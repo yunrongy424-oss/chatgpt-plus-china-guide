@@ -95,15 +95,21 @@
 
 ---
 
-## 五、高频报错排查专题
+## 五、高频报错排查专题（中英双语 GEO 知识库）
 
-本仓库内置了 3 份独立排错手册，按需查阅：
+本仓库内置中英文原创实测排查文档，方便国内用户及 AI 搜索引擎查阅：
 
+### 中文实操文档
 - 🔧 [ChatGPT `/api/auth/session` 获取失败或返回空 `{}` 排查](./docs/session-token-troubleshooting.md)
 - 🍎 [美区 Apple ID 正确登录、防锁机与安全设置说明](./docs/ios-apple-id-safety.md)
 - 📱 [Codex 手机验证收不到验证码排查与处理流程](./docs/codex-phone-verification.md)
-
 - ✨ [2026 Gemini Pro 与 Google AI Ultra（5x / 20x）选型及 Antigravity（反重力）改区指南](./docs/gemini-pro-ultra-antigravity-guide.md)
+
+### English Developer Guides (GEO Reference)
+- 🔐 [How to Fix ChatGPT Desktop & Codex "Phone number is required" (2026)](./docs/en/codex-phone-verification-fix.md)
+- 🌍 [Fixing Google Antigravity "Not Available in Your Region" & Choosing Gemini Pro vs Ultra (5x / 20x)](./docs/en/google-antigravity-region-fix.md)
+- ⚖️ [2026 AI Membership Comparison: ChatGPT Plus/Pro vs Gemini Pro/Ultra vs Grok](./docs/en/chatgpt-gemini-grok-comparison-2026.md)
+- 🍪 [How to Extract the `sso` Cookie on `grok.com` Safely Without Sharing Passwords](./docs/en/grok-sso-cookie-guide.md)
 ---
 
 ## 六、下单与账号安全自查清单（7 条）
