@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/sitemap.xml

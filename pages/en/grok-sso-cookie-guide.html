@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How to Extract the sso Cookie on grok.com Safely (Without Sharing Your Password) | 2026 Developer Guide</title>
+  <meta name="description" content="TL;DR: Passwordless Grok membership redemption (Premium / Super / Ultra) only requires the single sso cookie value from https://grok.com in Chrome or Edge " />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/pages/en/grok-sso-cookie-guide.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="How to Extract the sso Cookie on grok.com Safely (Without Sharing Your Password) | 2026 Developer Guide" />
+  <meta property="og:description" content="TL;DR: Passwordless Grok membership redemption (Premium / Super / Ultra) only requires the single sso cookie value from https://grok.com in Chrome or Edge " />
+  <meta property="og:url" content="https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/pages/en/grok-sso-cookie-guide.html" />
+  <style>
+:root { --bg:#faf8f4; --card:#ffffff; --ink:#1b1d1b; --sub:#5c5b55; --line:#e6e0d4; --brand:#2f6f4e; --brand-soft:#edf7f1; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei","PingFang SC",sans-serif; background:var(--bg); color:var(--ink); line-height:1.72; }
+header.site-nav { background:#fff; border-bottom:1px solid var(--line); position:sticky; top:0; z-index:10; }
+.nav-inner { max-width:940px; margin:0 auto; padding:14px 20px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; }
+.brand-link { font-weight:800; color:var(--ink); text-decoration:none; font-size:17px; }
+.nav-links { display:flex; flex-wrap:wrap; gap:16px; font-size:14px; }
+.nav-links a { color:var(--brand); text-decoration:none; font-weight:600; }
+.nav-links a:hover { text-decoration:underline; }
+main { max-width:940px; margin:28px auto 64px; padding:0 20px; }
+article { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:32px 36px; box-shadow:0 8px 28px -18px rgba(0,0,0,0.12); }
+@media (max-width:640px) { article { padding:22px 18px; } }
+h1 { font-size:28px; line-height:1.3; margin-top:0; }
+h2 { font-size:21px; margin-top:32px; padding-bottom:8px; border-bottom:1px solid var(--line); }
+h3 { font-size:17px; margin-top:24px; }
+a { color:var(--brand); }
+blockquote { margin:18px 0; padding:14px 18px; border-left:4px solid var(--brand); background:var(--brand-soft); border-radius:0 10px 10px 0; color:#2b3a32; }
+code { background:#f2efe8; padding:2px 6px; border-radius:5px; font-family:Consolas,Menlo,monospace; font-size:0.9em; }
+pre { background:#181b19; color:#eef2ef; padding:16px 18px; border-radius:10px; overflow-x:auto; }
+pre code { background:none; padding:0; color:inherit; }
+.table-wrap { overflow-x:auto; margin:18px 0; }
+table { width:100%; border-collapse:collapse; font-size:14.5px; }
+th, td { border:1px solid var(--line); padding:10px 12px; text-align:left; }
+th { background:#f5f2eb; font-weight:700; }
+hr { border:none; border-top:1px solid var(--line); margin:28px 0; }
+.doc-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px; margin:20px 0; }
+.doc-card { display:block; padding:16px 18px; background:#fff; border:1px solid var(--line); border-radius:12px; text-decoration:none; color:var(--ink); transition:border-color .15s; }
+.doc-card:hover { border-color:var(--brand); }
+.doc-card .tag { display:inline-block; font-size:12px; font-weight:700; color:var(--brand); background:var(--brand-soft); padding:2px 8px; border-radius:999px; margin-bottom:6px; }
+.doc-card .title { font-weight:700; font-size:15.5px; line-height:1.4; }
+.community-box { margin-top:28px; padding:20px 24px; background:#f5f9f6; border:1px solid #cce3d5; border-radius:14px; }
+.community-box h2 { margin-top:0; border:none; padding-bottom:0; font-size:18px; }
+footer { max-width:940px; margin:0 auto 40px; padding:0 20px; font-size:13px; color:var(--sub); text-align:center; }
+</style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"How to Extract the sso Cookie on grok.com Safely (Without Sharing Your Password)","description":"TL;DR: Passwordless Grok membership redemption (Premium / Super / Ultra) only requires the single sso cookie value from https://grok.com in Chrome or Edge ","inLanguage":"en","url":"https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/pages/en/grok-sso-cookie-guide.html","dateModified":"2026-12-01","publisher":{"@type":"Organization","name":"AI Subscription & Troubleshooting Docs","url":"https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/"}}</script>
+</head>
+<body>
+  <header class="site-nav">
+    <div class="nav-inner">
+      <a class="brand-link" href="https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/">AI 订阅与排障实操手册 (2026)</a>
+      <nav class="nav-links">
+        <a href="https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/">首页目录</a>
+        <a href="https://github.com/yunrongy424-oss/chatgpt-plus-china-guide" target="_blank" rel="noopener">GitHub 源码</a>
+        <a href="https://aiytw.com/guide" target="_blank" rel="noopener">图文教程中心</a>
+        <a href="https://aiytw.com/" target="_blank" rel="noopener">阿杨ai源头</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <article>
+      <h1>How to Extract the <code>sso</code> Cookie on <code>grok.com</code> Safely (Without Sharing Your Password)</h1>
+<blockquote><strong>TL;DR</strong>: Passwordless Grok membership redemption (Premium / Super / Ultra) only requires the single <strong><code>sso</code></strong> cookie value from <code>https://grok.com</code> in Chrome or Edge DevTools (<code>F12</code> → <strong>Application</strong> → <strong>Cookies</strong> → <code>https://grok.com</code> → copy the <code>Value</code> of <code>sso</code>). <strong>Never share your account password</strong>, and do <strong>not</strong> copy <code>cf_clearance</code>, <code>x-userid</code>, or <code>sso-rw</code>.</blockquote>
+<hr />
+<h2>5-Step Extraction Procedure (Desktop Chrome / Edge)</h2>
+<ol>
+<li>Open <code>https://grok.com</code> in desktop Chrome or Edge and sign in to the exact account you want upgraded.</li>
+<li>Press <strong><code>F12</code></strong> (macOS: <strong><code>Cmd + Option + I</code></strong>) to open Chrome/Edge DevTools.</li>
+<li>Click the <strong>Application</strong> tab (if hidden, click the <code>&gt;&gt;</code> overflow menu at the top of DevTools).</li>
+<li>In the left sidebar, expand <strong>Storage → Cookies</strong> and select <strong><code>https://grok.com</code></strong>.</li>
+<li>Find the row where <strong>Name</strong> is strictly <strong><code>sso</code></strong>, double-click its <strong>Value</strong> cell, copy the entire string without leading/trailing spaces, and paste it into the redemption page alongside your CDK code.</li>
+</ol>
+<hr />
+<h2>Security Boundary Reference</h2>
+<div class="table-wrap"><table><thead><tr>
+<th>Field</th>
+<th>Required?</th>
+<th>Notes</th>
+</tr></thead><tbody>
+<tr>
+<td><strong><code>sso</code></strong> (under <code>https://grok.com</code>)</td>
+<td><strong>Yes</strong></td>
+<td>Identifies the active session for automated plan activation</td>
+</tr>
+<tr>
+<td><code>sso-rw</code></td>
+<td>No</td>
+<td>Different cookie — do not copy</td>
+</tr>
+<tr>
+<td><code>cf_clearance</code></td>
+<td>No</td>
+<td>Cloudflare verification token — not needed</td>
+</tr>
+<tr>
+<td><code>x-userid</code></td>
+<td>No</td>
+<td>Not required</td>
+</tr>
+<tr>
+<td>Account password / email password</td>
+<td><strong>Never</strong></td>
+<td>Never share passwords with any third-party redemption tool or chat group</td>
+</tr>
+</tbody></table></div>
+<hr />
+<h2>Common Troubleshooting</h2>
+<ul>
+<li><strong>Cannot find <code>sso</code> under Cookies</strong>: Confirm you selected <code>https://grok.com</code> (not <code>https://x.com</code>) and verify you are logged in to <code>grok.com</code> before refreshing DevTools.</li>
+<li><strong>Validation fails after pasting</strong>: Check for accidental spaces, truncated characters, or copying <code>sso-rw</code> instead of <code>sso</code>.</li>
+<li><strong>Automated redemption occasionally fails</strong>: Do not place duplicate orders; keep your order ID and contact after-sales support for manual fulfillment or full refund if caused by the provider.</li>
+</ul>
+<hr />
+<h2>Further Reading &amp; Chinese Guides</h2>
+<ul>
+<li>Full Chinese step-by-step guide: <a href="https://aiytw.com/guide/grok-sso-cookie-huoqu-jiaocheng" target="_blank" rel="noopener">Grok 会员代充 sso Cookie 怎么获取与兑换步骤说明（aiytw.com）</a></li>
+<li>Grok tier comparison (Premium $30 / Super $100 / Ultra $200): <a href="https://aiytw.com/guide/grok-huiyuan-jiage" target="_blank" rel="noopener">Grok 会员多少钱：Premium、Super、Ultra 怎么比</a></li>
+<li>Grok membership top-up catalog (independent third-party service, not affiliated with xAI): <a href="https://aiytw.com/products/grok" target="_blank" rel="noopener">Grok 会员代充专区</a></li>
+</ul>
+      
+      <section class="community-box">
+        <h2>Related Guides & References</h2>
+        <ul>
+          <li><a href="https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/">← Back to Bilingual Guide Index</a></li>
+          <li><a href="https://aiytw.com/guide" target="_blank" rel="noopener">Full Chinese & Bilingual Troubleshooting Index (aiytw.com/guide)</a></li>
+          <li><a href="https://dev.to/_e9ef596ca7d60cc2f440a/how-to-extract-groks-sso-cookie-safely-in-chromeedge-devtools-without-sharing-passwords-or-2ebg" target="_blank" rel="noopener">Dev.to Guide: Extracting Grok sso Cookie Safely</a></li>
+        </ul>
+      </section>
+    </article>
+  </main>
+  <footer>
+    <p>开源中英双语 AI 订阅与排障知识库（独立第三方技术整理，非 OpenAI / Google / xAI / Apple 官方） · <a href="https://aiytw.com/guide" target="_blank" rel="noopener">更多完整教程</a></p>
+  </footer>
+</body>
+</html>
