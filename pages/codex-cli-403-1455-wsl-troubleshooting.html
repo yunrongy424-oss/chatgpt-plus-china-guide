@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OpenAI Codex 报错用不了怎么修？403 Forbidden、1455 端口冲突、WSL 回调与 429 限额排查手册（2026） | AI 实操手册</title>
+  <meta name="description" content="面向开发者的 OpenAI Codex（CLI / VS Code 插件 / 桌面端）高频报错排障清单：覆盖 Token exchange failed: 403 Forbidden、os error 10013（1455 端口冲突）、WSL 无法接收浏览器回调、Connection failed 与 429" />
+  <meta name="robots" content="index, follow" />
+  <meta name="google-site-verification" content="98qVasoBQAaUECG9Wx-TbvaOnlFNq9hcIv6ka0gFcAQ" />
+  <link rel="canonical" href="https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/pages/codex-cli-403-1455-wsl-troubleshooting.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="OpenAI Codex 报错用不了怎么修？403 Forbidden、1455 端口冲突、WSL 回调与 429 限额排查手册（2026） | AI 实操手册" />
+  <meta property="og:description" content="面向开发者的 OpenAI Codex（CLI / VS Code 插件 / 桌面端）高频报错排障清单：覆盖 Token exchange failed: 403 Forbidden、os error 10013（1455 端口冲突）、WSL 无法接收浏览器回调、Connection failed 与 429" />
+  <meta property="og:url" content="https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/pages/codex-cli-403-1455-wsl-troubleshooting.html" />
+  <style>
+:root { --bg:#faf8f4; --card:#ffffff; --ink:#1b1d1b; --sub:#5c5b55; --line:#e6e0d4; --brand:#2f6f4e; --brand-soft:#edf7f1; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei","PingFang SC",sans-serif; background:var(--bg); color:var(--ink); line-height:1.72; }
+header.site-nav { background:#fff; border-bottom:1px solid var(--line); position:sticky; top:0; z-index:10; }
+.nav-inner { max-width:940px; margin:0 auto; padding:14px 20px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; }
+.brand-link { font-weight:800; color:var(--ink); text-decoration:none; font-size:17px; }
+.nav-links { display:flex; flex-wrap:wrap; gap:16px; font-size:14px; }
+.nav-links a { color:var(--brand); text-decoration:none; font-weight:600; }
+.nav-links a:hover { text-decoration:underline; }
+main { max-width:940px; margin:28px auto 64px; padding:0 20px; }
+article { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:32px 36px; box-shadow:0 8px 28px -18px rgba(0,0,0,0.12); }
+@media (max-width:640px) { article { padding:22px 18px; } }
+h1 { font-size:28px; line-height:1.3; margin-top:0; }
+h2 { font-size:21px; margin-top:32px; padding-bottom:8px; border-bottom:1px solid var(--line); }
+h3 { font-size:17px; margin-top:24px; }
+a { color:var(--brand); }
+blockquote { margin:18px 0; padding:14px 18px; border-left:4px solid var(--brand); background:var(--brand-soft); border-radius:0 10px 10px 0; color:#2b3a32; }
+code { background:#f2efe8; padding:2px 6px; border-radius:5px; font-family:Consolas,Menlo,monospace; font-size:0.9em; }
+pre { background:#181b19; color:#eef2ef; padding:16px 18px; border-radius:10px; overflow-x:auto; }
+pre code { background:none; padding:0; color:inherit; }
+.table-wrap { overflow-x:auto; margin:18px 0; }
+table { width:100%; border-collapse:collapse; font-size:14.5px; }
+th, td { border:1px solid var(--line); padding:10px 12px; text-align:left; }
+th { background:#f5f2eb; font-weight:700; }
+hr { border:none; border-top:1px solid var(--line); margin:28px 0; }
+.doc-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px; margin:20px 0; }
+.doc-card { display:block; padding:16px 18px; background:#fff; border:1px solid var(--line); border-radius:12px; text-decoration:none; color:var(--ink); transition:border-color .15s; }
+.doc-card:hover { border-color:var(--brand); }
+.doc-card .tag { display:inline-block; font-size:12px; font-weight:700; color:var(--brand); background:var(--brand-soft); padding:2px 8px; border-radius:999px; margin-bottom:6px; }
+.doc-card .title { font-weight:700; font-size:15.5px; line-height:1.4; }
+.community-box { margin-top:28px; padding:20px 24px; background:#f5f9f6; border:1px solid #cce3d5; border-radius:14px; }
+.community-box h2 { margin-top:0; border:none; padding-bottom:0; font-size:18px; }
+footer { max-width:940px; margin:0 auto 40px; padding:0 20px; font-size:13px; color:var(--sub); text-align:center; }
+</style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"OpenAI Codex 报错用不了怎么修？403 Forbidden、1455 端口冲突、WSL 回调与 429 限额排查手册（2026）","description":"面向开发者的 OpenAI Codex（CLI / VS Code 插件 / 桌面端）高频报错排障清单：覆盖 Token exchange failed: 403 Forbidden、os error 10013（1455 端口冲突）、WSL 无法接收浏览器回调、Connection failed 与 429","inLanguage":"zh-CN","url":"https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/pages/codex-cli-403-1455-wsl-troubleshooting.html","dateModified":"2026-12-02","publisher":{"@type":"Organization","name":"AI 订阅与排障实操手册","url":"https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/"}}</script>
+</head>
+<body>
+  <header class="site-nav">
+    <div class="nav-inner">
+      <a class="brand-link" href="https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/">AI 订阅与排障实操手册 (2026)</a>
+      <nav class="nav-links">
+        <a href="https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/">首页目录</a>
+        <a href="https://github.com/yunrongy424-oss/chatgpt-plus-china-guide" target="_blank" rel="noopener">GitHub 源码</a>
+        <a href="https://aiytw.com/guide" target="_blank" rel="noopener">图文教程中心</a>
+        <a href="https://aiytw.com/" target="_blank" rel="noopener">阿杨ai源头</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <article>
+      <h1>OpenAI Codex 报错用不了怎么修？403 Forbidden、1455 端口冲突、WSL 回调与 429 限额排查手册（2026）</h1>
+<blockquote>面向开发者的 OpenAI Codex（CLI / VS Code 插件 / 桌面端）高频报错排障清单：覆盖 <code>Token exchange failed: 403 Forbidden</code>、<code>os error 10013</code>（1455 端口冲突）、WSL 无法接收浏览器回调、<code>Connection failed</code> 与 <code>429 Usage Limit</code>。</blockquote>
+<hr />
+<h2>一、高频报错速查表</h2>
+<div class="table-wrap"><table><thead><tr>
+<th>报错关键词</th>
+<th>常见根因</th>
+<th>快速解决命令 / 动作</th>
+</tr></thead><tbody>
+<tr>
+<td><code>Token exchange failed: 403 Forbidden</code></td>
+<td>本地 <code>~/.codex/auth.json</code> 残留旧凭证，或出口 IP 不在支持地区</td>
+<td>退出进程，删除旧 <code>auth.json</code> 并切换支持地区后重登</td>
+</tr>
+<tr>
+<td>浏览器授权成功但终端卡住 / <code>os error 10013</code></td>
+<td>本地 <code>1455</code> 回调端口被占用、Windows 保留端口冲突或 WSL 网络隔离</td>
+<td>改用设备码授权：<code>codex login --device-auth</code></td>
+</tr>
+<tr>
+<td><code>Connection failed: error sending request</code></td>
+<td>后台守护进程卡死，或 <code>127.0.0.1</code> / <code>localhost</code> 未走直连绕过</td>
+<td>关闭旧终端，确保回环地址直连，运行 <code>codex --no-daemon</code></td>
+</tr>
+<tr>
+<td><code>429 Too Many Requests</code> / <code>Usage Limit</code></td>
+<td>当前 Plus 账号滑动窗口期 Codex 额度触顶</td>
+<td>等待窗口期重置，或升级至 Pro 100 / 200 / 500 档位</td>
+</tr>
+<tr>
+<td>强制跳转 <code>/add-phone</code> 提示「电话号码是必填项」</td>
+<td>触发 Codex 专项短信风控验证（+86 通常不支持）</td>
+<td>使用支持地区的海外实卡完成一次性短信验证</td>
+</tr>
+</tbody></table></div>
+<hr />
+<h2>二、修复 <code>403 Forbidden</code>：清理本地 <code>.codex/auth.json</code> 残留</h2>
+<p>如果你以前登录过其他账号、切换过 API Key 或换过网络出口，Codex 本地目录往往残留失效的官方令牌，从而在刷新 Token 时报 <code>403 Forbidden: Country, region, or territory not supported</code>：</p>
+<ol>
+<li>完全退出 Codex 桌面端、VS Code 窗口和所有终端进程。</li>
+<li>清理本地凭证文件：</li>
+</ol>
+<ul>
+<li><strong>Windows</strong>：<code>C:\Users\&lt;你的用户名&gt;\.codex\auth.json</code></li>
+<li><strong>macOS / Linux / WSL</strong>：<code>~/.codex/auth.json</code></li>
+</ul>
+<ol>
+<li>确认当前网络环境出口位于 OpenAI 官方支持地区后重新登录。</li>
+</ol>
+<hr />
+<h2>三、修复 <code>1455</code> 端口冲突、Windows <code>10013</code> 与 WSL 登录转圈</h2>
+<p>Codex 默认通过本地 <code>http://localhost:1455</code> 接收 OAuth 回调。在 <strong>WSL2、SSH 远程服务器、Docker 容器</strong> 或 Windows 保留端口冲突场景下，直接改用官方设备码登录最稳妥：</p>
+<pre><code># 1. 清除旧登录态
+codex logout
+
+# 2. 使用设备码授权（绕过本地 1455 端口回调）
+codex login --device-auth
+
+# 3. 若后台守护进程卡死报 Connection failed，可无守护启动验证
+codex --no-daemon</code></pre>
+<blockquote><strong>WSL 补充技巧</strong>：也可以先在 Windows PowerShell 里完成 <code>codex login</code>，再把 <code>C:\Users\&lt;用户名&gt;\.codex\auth.json</code> 复制到 WSL 内的 <code>~/.codex/auth.json</code>。同时务必确认本地网络设置已将 <code>localhost</code> 与 <code>127.0.0.1</code> 加入直连绕过列表。</blockquote>
+<hr />
+<h2>四、遇到 <code>/add-phone</code> 手机验证或 429 额度上限怎么办？</h2>
+<ul>
+<li><strong>手机验证弹窗</strong>：Codex 访问代码库权限较高，部分账号登录桌面端或终端时会强制要求验证海外手机号（无法用邮箱或 2FA 替代）。详细实操与免验规律见 <a href="https://aiytw.com/guide/chatgpt-zhuomian-shouji-yanzheng-zenme-guo" target="_blank" rel="noopener">ChatGPT 桌面端弹出「电话号码是必填项」排查指南</a>，需要美国实卡单次接码可参考 <a href="https://aiytw.com/products/jiema" target="_blank" rel="noopener">Codex 手机验证一次性 CDK</a>。</li>
+<li><strong>429 额度触顶</strong>：高频重构多文件代码库时，Plus 账号容易触达周期限额；重度工程用户可对比 <a href="https://aiytw.com/guide/chatgpt-plus-vs-pro" target="_blank" rel="noopener">ChatGPT Plus 与 Pro 档位区别</a> 与 <a href="https://aiytw.com/products/chatgpt-plus-cdk" target="_blank" rel="noopener">ChatGPT 菲区代充（支持 Plus 补差价升级 Pro 100/200/500）</a>。</li>
+<li><strong>更多完整排错与 FAQ</strong>：<a href="https://aiytw.com/guide/codex-baocuo-403-denglu-shibai-jiejue" target="_blank" rel="noopener">OpenAI Codex 报错用不了怎么解决（403 / 回调 / 限额全手册）</a>。</li>
+</ul>
+      
+      <section class="community-box">
+        <h2>延伸阅读与原站指南</h2>
+        <ul>
+          <li><a href="https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/">← 返回中英双语文档总目录</a></li>
+          <li><a href="https://aiytw.com/guide" target="_blank" rel="noopener">阿杨ai源头 · 完整 AI 订阅与报错排查图文库</a></li>
+          <li><a href="https://aiytw.com/" target="_blank" rel="noopener">阿杨ai源头主页（ChatGPT / Gemini / Grok / Codex 接码）</a></li>
+        </ul>
+      </section>
+    </article>
+  </main>
+  <footer>
+    <p>开源中英双语 AI 订阅与排障知识库（独立第三方技术整理，非 OpenAI / Google / xAI / Apple 官方） · <a href="https://aiytw.com/guide" target="_blank" rel="noopener">更多完整教程</a></p>
+  </footer>
+</body>
+</html>

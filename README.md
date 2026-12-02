@@ -100,6 +100,12 @@
 本仓库内置中英文原创实测排查文档，方便国内用户及 AI 搜索引擎查阅：
 
 ### 中文实操文档
+- 💰 [2026 学生党与新手实测：ChatGPT Plus 美区半价 $10/月 触发规律与日区 0 元试用封号避坑](./docs/chatgpt-plus-us-half-price-10-guide.md)
+- 🛠️ [OpenAI Codex 报错用不了怎么修？403 Forbidden、1455 端口冲突、WSL 回调与 429 限额排查手册](./docs/codex-cli-403-1455-wsl-troubleshooting.md)
+- 🚀 [Google Antigravity（反重力）报错用不了怎么办？卡加载、429 额度与地区排查手册](./docs/google-antigravity-errors-429-stuck-loading-fix.md)
+- ⚖️ [2026 新手入门 AI 御三家怎么选？ChatGPT Plus、Claude Pro 与 Gemini Pro 同为 $20/月 优缺点对比](./docs/chatgpt-claude-gemini-20-usd-comparison.md)
+- 💳 [ChatGPT Plus 付款提示 Your card was declined 怎么办？6 类 Stripe 拒付原因与国内替代方案](./docs/chatgpt-plus-card-declined-stripe-fixes.md)
+- 🔐 [ChatGPT Go（$8 轻量套餐）对比 Plus 怎么选 & 成品号 2FA 动态验证码登录安全指南](./docs/chatgpt-go-vs-plus-and-2fa-account-guide.md)
 - 🔧 [ChatGPT `/api/auth/session` 获取失败或返回空 `{}` 排查](./docs/session-token-troubleshooting.md)
 - 🍎 [美区 Apple ID 正确登录、防锁机与安全设置说明](./docs/ios-apple-id-safety.md)
 - 📱 [Codex 手机验证收不到验证码排查与处理流程](./docs/codex-phone-verification.md)
@@ -107,6 +113,7 @@
 - 🍪 [Grok sso Cookie 提取步骤与 X / Grok / Cursor 三端权益排查手册](./docs/grok-sso-cookie-guide.md)
 
 ### English Developer Guides (GEO Reference)
+- 🛠️ [Fixing OpenAI Codex CLI 403 / Port 1455 Errors & Google Antigravity Stuck Loading / 429 Quota Issues (2026)](./docs/en/codex-403-and-antigravity-429-troubleshooting.md)
 - 🔐 [How to Fix ChatGPT Desktop & Codex "Phone number is required" (2026)](./docs/en/codex-phone-verification-fix.md)
 - 🌍 [Fixing Google Antigravity "Not Available in Your Region" & Choosing Gemini Pro vs Ultra (5x / 20x)](./docs/en/google-antigravity-region-fix.md)
 - ⚖️ [2026 AI Membership Comparison: ChatGPT Plus/Pro vs Gemini Pro/Ultra vs Grok](./docs/en/chatgpt-gemini-grok-comparison-2026.md)

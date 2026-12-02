@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ChatGPT Plus 付款提示 Your card was declined 怎么办？6 类 Stripe 拒付原因与国内替代方案（2026） | AI 实操手册</title>
+  <meta name="description" content="整理 ChatGPT 网页版 Stripe 结账常见报错（Your card has been declined、Your card does not support this type of purchase、We are unable to authenticate your payment method" />
+  <meta name="robots" content="index, follow" />
+  <meta name="google-site-verification" content="98qVasoBQAaUECG9Wx-TbvaOnlFNq9hcIv6ka0gFcAQ" />
+  <link rel="canonical" href="https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/pages/chatgpt-plus-card-declined-stripe-fixes.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="ChatGPT Plus 付款提示 Your card was declined 怎么办？6 类 Stripe 拒付原因与国内替代方案（2026） | AI 实操手册" />
+  <meta property="og:description" content="整理 ChatGPT 网页版 Stripe 结账常见报错（Your card has been declined、Your card does not support this type of purchase、We are unable to authenticate your payment method" />
+  <meta property="og:url" content="https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/pages/chatgpt-plus-card-declined-stripe-fixes.html" />
+  <style>
+:root { --bg:#faf8f4; --card:#ffffff; --ink:#1b1d1b; --sub:#5c5b55; --line:#e6e0d4; --brand:#2f6f4e; --brand-soft:#edf7f1; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei","PingFang SC",sans-serif; background:var(--bg); color:var(--ink); line-height:1.72; }
+header.site-nav { background:#fff; border-bottom:1px solid var(--line); position:sticky; top:0; z-index:10; }
+.nav-inner { max-width:940px; margin:0 auto; padding:14px 20px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; }
+.brand-link { font-weight:800; color:var(--ink); text-decoration:none; font-size:17px; }
+.nav-links { display:flex; flex-wrap:wrap; gap:16px; font-size:14px; }
+.nav-links a { color:var(--brand); text-decoration:none; font-weight:600; }
+.nav-links a:hover { text-decoration:underline; }
+main { max-width:940px; margin:28px auto 64px; padding:0 20px; }
+article { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:32px 36px; box-shadow:0 8px 28px -18px rgba(0,0,0,0.12); }
+@media (max-width:640px) { article { padding:22px 18px; } }
+h1 { font-size:28px; line-height:1.3; margin-top:0; }
+h2 { font-size:21px; margin-top:32px; padding-bottom:8px; border-bottom:1px solid var(--line); }
+h3 { font-size:17px; margin-top:24px; }
+a { color:var(--brand); }
+blockquote { margin:18px 0; padding:14px 18px; border-left:4px solid var(--brand); background:var(--brand-soft); border-radius:0 10px 10px 0; color:#2b3a32; }
+code { background:#f2efe8; padding:2px 6px; border-radius:5px; font-family:Consolas,Menlo,monospace; font-size:0.9em; }
+pre { background:#181b19; color:#eef2ef; padding:16px 18px; border-radius:10px; overflow-x:auto; }
+pre code { background:none; padding:0; color:inherit; }
+.table-wrap { overflow-x:auto; margin:18px 0; }
+table { width:100%; border-collapse:collapse; font-size:14.5px; }
+th, td { border:1px solid var(--line); padding:10px 12px; text-align:left; }
+th { background:#f5f2eb; font-weight:700; }
+hr { border:none; border-top:1px solid var(--line); margin:28px 0; }
+.doc-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px; margin:20px 0; }
+.doc-card { display:block; padding:16px 18px; background:#fff; border:1px solid var(--line); border-radius:12px; text-decoration:none; color:var(--ink); transition:border-color .15s; }
+.doc-card:hover { border-color:var(--brand); }
+.doc-card .tag { display:inline-block; font-size:12px; font-weight:700; color:var(--brand); background:var(--brand-soft); padding:2px 8px; border-radius:999px; margin-bottom:6px; }
+.doc-card .title { font-weight:700; font-size:15.5px; line-height:1.4; }
+.community-box { margin-top:28px; padding:20px 24px; background:#f5f9f6; border:1px solid #cce3d5; border-radius:14px; }
+.community-box h2 { margin-top:0; border:none; padding-bottom:0; font-size:18px; }
+footer { max-width:940px; margin:0 auto 40px; padding:0 20px; font-size:13px; color:var(--sub); text-align:center; }
+</style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"ChatGPT Plus 付款提示 Your card was declined 怎么办？6 类 Stripe 拒付原因与国内替代方案（2026）","description":"整理 ChatGPT 网页版 Stripe 结账常见报错（Your card has been declined、Your card does not support this type of purchase、We are unable to authenticate your payment method","inLanguage":"zh-CN","url":"https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/pages/chatgpt-plus-card-declined-stripe-fixes.html","dateModified":"2026-12-02","publisher":{"@type":"Organization","name":"AI 订阅与排障实操手册","url":"https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/"}}</script>
+</head>
+<body>
+  <header class="site-nav">
+    <div class="nav-inner">
+      <a class="brand-link" href="https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/">AI 订阅与排障实操手册 (2026)</a>
+      <nav class="nav-links">
+        <a href="https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/">首页目录</a>
+        <a href="https://github.com/yunrongy424-oss/chatgpt-plus-china-guide" target="_blank" rel="noopener">GitHub 源码</a>
+        <a href="https://aiytw.com/guide" target="_blank" rel="noopener">图文教程中心</a>
+        <a href="https://aiytw.com/" target="_blank" rel="noopener">阿杨ai源头</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <article>
+      <h1>ChatGPT Plus 付款提示 Your card was declined 怎么办？6 类 Stripe 拒付原因与国内替代方案（2026）</h1>
+<blockquote>整理 ChatGPT 网页版 Stripe 结账常见报错（<code>Your card has been declined</code>、<code>Your card does not support this type of purchase</code>、<code>We are unable to authenticate your payment method</code>）的排查清单与止损步骤。</blockquote>
+<hr />
+<h2>一、报错文案与根因速查表</h2>
+<div class="table-wrap"><table><thead><tr>
+<th>Stripe 报错提示</th>
+<th>常见原因</th>
+<th>推荐处理方式</th>
+</tr></thead><tbody>
+<tr>
+<td><code>Your card has been declined</code></td>
+<td>发卡行拦截境外订阅、余额未覆盖税费/预授权，或预付卡卡段（BIN）被风控</td>
+<td>留足 $22+ 余额并确认境外无卡支付开启；若为被批量拉黑的预付卡则停止硬刷</td>
+</tr>
+<tr>
+<td><code>Your card does not support this type of purchase</code></td>
+<td>卡片不支持周期性扣款（Recurring Billing）或限制 AI 商户类别</td>
+<td>单次储值卡通常无法绑定月度自动续订，建议更换正规通道</td>
+</tr>
+<tr>
+<td><code>We are unable to authenticate your payment method</code></td>
+<td>3DS 验证失败，或账单地址与出口地区偏差过大</td>
+<td>立即暂停重试，改填美国免税州账单邮编并冷却 24 小时</td>
+</tr>
+<tr>
+<td>短时间多次失败触发限流</td>
+<td>几分钟内连续换卡提交超过 3 次触发欺诈锁</td>
+<td>切勿继续反复提交，防止连带影响账号本身安全</td>
+</tr>
+</tbody></table></div>
+<hr />
+<h2>二、4 步止损与替代开通思路</h2>
+<ol>
+<li><strong>连续报错两次立即停手</strong>：频繁在同一个 OpenAI 账号上试刷多张卡片容易触发 Stripe 欺诈锁定。</li>
+<li><strong>确认免税州账单与余额</strong>：账单地址建议填美国免税州（如 Oregon 97201 / Delaware 19711），卡内至少预留 $22 以上。</li>
+<li><strong>检查原号保留 vs 新号低成本</strong>：</li>
+</ol>
+<ul>
+<li>已有常用 ChatGPT 账号且想保留全部聊天记录：选择不需要交出账号密码的低价区 CDK 自助兑换（菲区 / 埃区 / 智利区），详见 <a href="https://aiytw.com/guide/gpt-daichong-chongzhi-jiaocheng" target="_blank" rel="noopener">GPT 代充充值教程</a> 或 <a href="https://aiytw.com/products/chatgpt-plus-cdk" target="_blank" rel="noopener">ChatGPT 菲区代充</a>。</li>
+<li>无海外卡且预算偏紧的学生党：可查看 <a href="https://aiytw.com/guide/chatgpt-plus-meiqu-banjia-10-meiyuan-gonglue" target="_blank" rel="noopener">ChatGPT Plus 美区半价 10 美元攻略</a> 与 <a href="https://aiytw.com/products/chatgpt-plus-c" target="_blank" rel="noopener">半价成品 Plus 页面</a>。</li>
+</ul>
+<ol>
+<li><strong>完整 6 类原因与 FAQ</strong>：阅读原文 <a href="https://aiytw.com/guide/chatgpt-plus-yinhangka-beiju-zenme-ban" target="_blank" rel="noopener">ChatGPT Plus 付款提示银行卡被拒（Your card was declined）完整解决指南</a>。</li>
+</ol>
+      
+      <section class="community-box">
+        <h2>延伸阅读与原站指南</h2>
+        <ul>
+          <li><a href="https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/">← 返回中英双语文档总目录</a></li>
+          <li><a href="https://aiytw.com/guide" target="_blank" rel="noopener">阿杨ai源头 · 完整 AI 订阅与报错排查图文库</a></li>
+          <li><a href="https://aiytw.com/" target="_blank" rel="noopener">阿杨ai源头主页（ChatGPT / Gemini / Grok / Codex 接码）</a></li>
+        </ul>
+      </section>
+    </article>
+  </main>
+  <footer>
+    <p>开源中英双语 AI 订阅与排障知识库（独立第三方技术整理，非 OpenAI / Google / xAI / Apple 官方） · <a href="https://aiytw.com/guide" target="_blank" rel="noopener">更多完整教程</a></p>
+  </footer>
+</body>
+</html>
