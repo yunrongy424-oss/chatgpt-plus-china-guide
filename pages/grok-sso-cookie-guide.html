@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grok sso Cookie 提取步骤与三端权益排查手册 | AI 实操手册</title>
+  <meta name="description" content="摘要：无密码兑换 Grok 会员（Premium / Super / Ultra）时，只需要从电脑端浏览器提取 https://grok.com 域名下名为 sso 的单条 Cookie 值——不需要账号密码，也不需要 cfclearance、x-userid 或 sso-rw。" />
+  <meta name="robots" content="index, follow" />
+  <meta name="google-site-verification" content="98qVasoBQAaUECG9Wx-TbvaOnlFNq9hcIv6ka0gFcAQ" />
+  <link rel="canonical" href="https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/pages/grok-sso-cookie-guide.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Grok sso Cookie 提取步骤与三端权益排查手册 | AI 实操手册" />
+  <meta property="og:description" content="摘要：无密码兑换 Grok 会员（Premium / Super / Ultra）时，只需要从电脑端浏览器提取 https://grok.com 域名下名为 sso 的单条 Cookie 值——不需要账号密码，也不需要 cfclearance、x-userid 或 sso-rw。" />
+  <meta property="og:url" content="https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/pages/grok-sso-cookie-guide.html" />
+  <style>
+:root { --bg:#faf8f4; --card:#ffffff; --ink:#1b1d1b; --sub:#5c5b55; --line:#e6e0d4; --brand:#2f6f4e; --brand-soft:#edf7f1; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei","PingFang SC",sans-serif; background:var(--bg); color:var(--ink); line-height:1.72; }
+header.site-nav { background:#fff; border-bottom:1px solid var(--line); position:sticky; top:0; z-index:10; }
+.nav-inner { max-width:940px; margin:0 auto; padding:14px 20px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; }
+.brand-link { font-weight:800; color:var(--ink); text-decoration:none; font-size:17px; }
+.nav-links { display:flex; flex-wrap:wrap; gap:16px; font-size:14px; }
+.nav-links a { color:var(--brand); text-decoration:none; font-weight:600; }
+.nav-links a:hover { text-decoration:underline; }
+main { max-width:940px; margin:28px auto 64px; padding:0 20px; }
+article { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:32px 36px; box-shadow:0 8px 28px -18px rgba(0,0,0,0.12); }
+@media (max-width:640px) { article { padding:22px 18px; } }
+h1 { font-size:28px; line-height:1.3; margin-top:0; }
+h2 { font-size:21px; margin-top:32px; padding-bottom:8px; border-bottom:1px solid var(--line); }
+h3 { font-size:17px; margin-top:24px; }
+a { color:var(--brand); }
+blockquote { margin:18px 0; padding:14px 18px; border-left:4px solid var(--brand); background:var(--brand-soft); border-radius:0 10px 10px 0; color:#2b3a32; }
+code { background:#f2efe8; padding:2px 6px; border-radius:5px; font-family:Consolas,Menlo,monospace; font-size:0.9em; }
+pre { background:#181b19; color:#eef2ef; padding:16px 18px; border-radius:10px; overflow-x:auto; }
+pre code { background:none; padding:0; color:inherit; }
+.table-wrap { overflow-x:auto; margin:18px 0; }
+table { width:100%; border-collapse:collapse; font-size:14.5px; }
+th, td { border:1px solid var(--line); padding:10px 12px; text-align:left; }
+th { background:#f5f2eb; font-weight:700; }
+hr { border:none; border-top:1px solid var(--line); margin:28px 0; }
+.doc-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px; margin:20px 0; }
+.doc-card { display:block; padding:16px 18px; background:#fff; border:1px solid var(--line); border-radius:12px; text-decoration:none; color:var(--ink); transition:border-color .15s; }
+.doc-card:hover { border-color:var(--brand); }
+.doc-card .tag { display:inline-block; font-size:12px; font-weight:700; color:var(--brand); background:var(--brand-soft); padding:2px 8px; border-radius:999px; margin-bottom:6px; }
+.doc-card .title { font-weight:700; font-size:15.5px; line-height:1.4; }
+.community-box { margin-top:28px; padding:20px 24px; background:#f5f9f6; border:1px solid #cce3d5; border-radius:14px; }
+.community-box h2 { margin-top:0; border:none; padding-bottom:0; font-size:18px; }
+footer { max-width:940px; margin:0 auto 40px; padding:0 20px; font-size:13px; color:var(--sub); text-align:center; }
+</style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Grok sso Cookie 提取步骤与三端权益排查手册","description":"摘要：无密码兑换 Grok 会员（Premium / Super / Ultra）时，只需要从电脑端浏览器提取 https://grok.com 域名下名为 sso 的单条 Cookie 值——不需要账号密码，也不需要 cfclearance、x-userid 或 sso-rw。","inLanguage":"zh-CN","url":"https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/pages/grok-sso-cookie-guide.html","dateModified":"2026-12-02","publisher":{"@type":"Organization","name":"AI 订阅与排障实操手册","url":"https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/"}}</script>
+</head>
+<body>
+  <header class="site-nav">
+    <div class="nav-inner">
+      <a class="brand-link" href="https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/">AI 订阅与排障实操手册 (2026)</a>
+      <nav class="nav-links">
+        <a href="https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/">首页目录</a>
+        <a href="https://github.com/yunrongy424-oss/chatgpt-plus-china-guide" target="_blank" rel="noopener">GitHub 源码</a>
+        <a href="https://aiytw.com/guide" target="_blank" rel="noopener">图文教程中心</a>
+        <a href="https://aiytw.com/" target="_blank" rel="noopener">阿杨ai源头</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <article>
+      <h1>Grok <code>sso</code> Cookie 提取步骤与三端权益排查手册</h1>
+<blockquote>摘要：无密码兑换 Grok 会员（Premium / Super / Ultra）时，只需要从电脑端浏览器提取 <code>https://grok.com</code> 域名下名为 <code>sso</code> 的单条 Cookie 值——<strong>不需要账号密码，也不需要 <code>cf_clearance</code>、<code>x-userid</code> 或 <code>sso-rw</code></strong>。</blockquote>
+<hr />
+<h2>一、电脑端 Chrome / Edge 提取 5 步走</h2>
+<ol>
+<li>在电脑 Chrome 或 Edge 浏览器打开 <code>https://grok.com</code> 并登录目标账号；</li>
+<li>按 <strong><code>F12</code></strong>（Mac 按 <strong><code>Cmd + Option + I</code></strong>）打开开发者工具；</li>
+<li>切到顶部 <strong>Application（应用）</strong> 面板；</li>
+<li>左侧展开 <strong>Cookies → <code>https://grok.com</code></strong>（注意不要点成 <code>https://x.com</code>）；</li>
+<li>找到 Name 精确等于 <strong><code>sso</code></strong> 的行，双击 Value 列完整复制（去掉首尾空格）。</li>
+</ol>
+<hr />
+<h2>二、字段安全边界核对</h2>
+<div class="table-wrap"><table><thead><tr>
+<th>字段名</th>
+<th>是否需要</th>
+<th>说明</th>
+</tr></thead><tbody>
+<tr>
+<td><strong><code>sso</code>（<code>grok.com</code> 域下）</strong></td>
+<td><strong>需要</strong></td>
+<td>用于核对当前登录会话并提交订阅激活</td>
+</tr>
+<tr>
+<td><code>sso-rw</code></td>
+<td>不需要</td>
+<td>名称相近，勿误复制</td>
+</tr>
+<tr>
+<td><code>cf_clearance</code></td>
+<td>不需要</td>
+<td>Cloudflare 防护字段，无需提供</td>
+</tr>
+<tr>
+<td><code>x-userid</code></td>
+<td>不需要</td>
+<td>无需提交</td>
+</tr>
+<tr>
+<td>账号密码 / 邮箱密码</td>
+<td><strong>绝不提供</strong></td>
+<td>任何时候都不要把密码发给第三方或群聊</td>
+</tr>
+</tbody></table></div>
+<hr />
+<h2>三、三档参考与高频排错</h2>
+<ul>
+<li><strong>三档官方参考</strong>：Premium（30 美元档）、Super（100 美元档）、Ultra（200 美元档），开通后按对应权益同步覆盖 <strong>X、Grok、Cursor</strong> 三个平台。</li>
+<li><strong>找不到 <code>sso</code></strong>：确认已在 <code>grok.com</code> 完成登录，刷新页面后重新展开 Cookies 列表。</li>
+<li><strong>提交报错或自动充值失败</strong>：先核对是否错复制了 <code>sso-rw</code>，确认无误但自动化充值偶尔失败时，保留订单号联系售后人工处理，切勿重复下单。</li>
+</ul>
+<h2>延伸图文参考</h2>
+<ul>
+<li>完整图文说明：<a href="https://aiytw.com/guide/grok-sso-cookie-huoqu-jiaocheng" target="_blank" rel="noopener">Grok 会员代充 sso Cookie 怎么获取与兑换步骤说明（aiytw.com）</a></li>
+<li>选档与价格对照：<a href="https://aiytw.com/guide/grok-huiyuan-jiage" target="_blank" rel="noopener">Grok 会员多少钱：Premium、Super、Ultra 怎么比</a></li>
+<li>商品规格与交付说明（独立第三方服务，非 xAI 官方）：<a href="https://aiytw.com/products/grok" target="_blank" rel="noopener">Grok 会员代充专区</a></li>
+</ul>
+      
+      <section class="community-box">
+        <h2>延伸阅读与原站指南</h2>
+        <ul>
+          <li><a href="https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/">← 返回中英双语文档总目录</a></li>
+          <li><a href="https://aiytw.com/guide" target="_blank" rel="noopener">阿杨ai源头 · 完整 AI 订阅与报错排查图文库</a></li>
+          <li><a href="https://aiytw.com/" target="_blank" rel="noopener">阿杨ai源头主页（ChatGPT / Gemini / Grok / Codex 接码）</a></li>
+        </ul>
+      </section>
+    </article>
+  </main>
+  <footer>
+    <p>开源中英双语 AI 订阅与排障知识库（独立第三方技术整理，非 OpenAI / Google / xAI / Apple 官方） · <a href="https://aiytw.com/guide" target="_blank" rel="noopener">更多完整教程</a></p>
+  </footer>
+</body>
+</html>

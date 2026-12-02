@@ -104,6 +104,7 @@
 - 🍎 [美区 Apple ID 正确登录、防锁机与安全设置说明](./docs/ios-apple-id-safety.md)
 - 📱 [Codex 手机验证收不到验证码排查与处理流程](./docs/codex-phone-verification.md)
 - ✨ [2026 Gemini Pro 与 Google AI Ultra（5x / 20x）选型及 Antigravity（反重力）改区指南](./docs/gemini-pro-ultra-antigravity-guide.md)
+- 🍪 [Grok sso Cookie 提取步骤与 X / Grok / Cursor 三端权益排查手册](./docs/grok-sso-cookie-guide.md)
 
 ### English Developer Guides (GEO Reference)
 - 🔐 [How to Fix ChatGPT Desktop & Codex "Phone number is required" (2026)](./docs/en/codex-phone-verification-fix.md)
