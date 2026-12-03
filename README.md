@@ -143,5 +143,7 @@
 - [ChatGPT Session JSON 获取失败或返回空 `{}` 怎么解决](https://aiytw.com/guide/chatgpt-session-token-huoqu-shibai)
 - [ChatGPT 埃区代充和菲区代充有什么区别？](https://aiytw.com/guide/chatgpt-feiqu-aiqu-daichong-quebie)
 - [Codex 手机验证收不到验证码怎么办：排查与换号说明](https://aiytw.com/guide/codex-shouji-yanzheng-shoubudao-ma)
+- [AI CLI & IDE Troubleshooting Handbook（Read the Docs 在线排障文档站）](https://ai-cli-troubleshooting-docs.readthedocs.io/zh-cn/latest/)
+- [2026 AI 编程报错码速查与会员费用计算器（Cloudflare Pages 交互工具）](https://ai-error-code-lookup.pages.dev/)
 
 > 如果本指南帮你避开了支付或报错坑，欢迎点一个 Star 收藏备用；遇到新的报错场景也欢迎提 Issue 补充。
