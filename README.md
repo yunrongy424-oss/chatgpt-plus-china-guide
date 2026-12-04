@@ -148,5 +148,6 @@
 - [ChatGPT 支付拒付诊断 & `/api/auth/session` 本地校验器（Netlify 免费工具）](https://chatgpt-payment-session-debugger.netlify.app/)
 - [2026 Global AI Subscriptions & CLI Quota Matrix（Codeberg Pages 中英对照站）](https://ayai.codeberg.page/)（源码镜像：[codeberg.org/AYai/pages](https://codeberg.org/AYai/pages)）
 - [2026 AI 账号安全加固 & 美区 Apple ID 防锁机互动自检清单（Neocities 纯静态清单）](https://ai-security-checklist.neocities.org/)
+- [2026 Google Antigravity 改区核查 & Grok sso Cookie 速查卡（Hugging Face Static Space）](https://ayai-dev-antigravity-grok-quickref.static.hf.space/)（Space 主页：[huggingface.co/spaces/ayai-dev/antigravity-grok-quickref](https://huggingface.co/spaces/ayai-dev/antigravity-grok-quickref)）
 
 > 如果本指南帮你避开了支付或报错坑，欢迎点一个 Star 收藏备用；遇到新的报错场景也欢迎提 Issue 补充。
