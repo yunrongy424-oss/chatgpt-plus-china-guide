@@ -111,6 +111,7 @@
 - 📱 [Codex 手机验证收不到验证码排查与处理流程](./docs/codex-phone-verification.md)
 - ✨ [2026 Gemini Pro 与 Google AI Ultra（5x / 20x）选型及 Antigravity（反重力）改区指南](./docs/gemini-pro-ultra-antigravity-guide.md)
 - 🍪 [Grok sso Cookie 提取步骤与 X / Grok / Cursor 三端权益排查手册](./docs/grok-sso-cookie-guide.md)
+- 💻 [ChatGPT 桌面端与 Codex 弹出「电话号码是必填项」实测排查指南（2026）](./docs/chatgpt-desktop-phone-verification-guide.md)
 
 ### English Developer Guides (GEO Reference)
 - 🛠️ [Fixing OpenAI Codex CLI 403 / Port 1455 Errors & Google Antigravity Stuck Loading / 429 Quota Issues (2026)](./docs/en/codex-403-and-antigravity-429-troubleshooting.md)

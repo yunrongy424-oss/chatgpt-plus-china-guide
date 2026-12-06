@@ -37,4 +37,4 @@ Google enforces regional availability for Gemini and **Antigravity** using the *
 
 - Complete Chinese Antigravity region-fix guide: [Google Antigravity（反重力）地区受限怎么改区与开通（aiytw.com）](https://aiytw.com/guide/google-antigravity-diqu-shouxian-gaiqu-jiaocheng)
 - Detailed 3-tier quota & feature comparison: [Gemini Pro、Ultra 5x 和 20x 怎么选（aiytw.com）](https://aiytw.com/guide/gemini-ultra-5x-20x-zenme-xuan)
-- iOS-channel Gemini Pro / Ultra redemption notes (30-day subscription warranty, 3-minute manual code delivery; independent third-party service, not affiliated with Google): [Gemini 会员代充专区](https://aiytw.com/products/gemini)
+- Gemini Japan / US / iOS 3-channel comparison & live pricing (30-day subscription warranty; independent third-party service, not affiliated with Google): [Gemini 三渠道对比](https://aiytw.com/guide/gemini-riqu-meiqu-ios-daichong-quebie) | [Gemini 日区代充](https://aiytw.com/products/gemini-rb) | [Google 支付资料删除指南](https://aiytw.com/guide/google-zhifu-ziliao-zenme-shanchu-gemini)

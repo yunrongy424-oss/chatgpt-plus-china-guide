@@ -41,8 +41,10 @@ Antigravity 会同时校验你的 **当前出口地区** 与 **Google 账号历�
 - **日常学习与轻度开发**：选择 **Gemini Pro**；
 - **高频项目开发 / 每日重度使用 Antigravity**：选择 **Google AI Ultra 5x** 或 **Ultra 20x** 获取多倍配额。
 
-详细三档配额对比与 iOS 渠道 30 天质保开通说明：
+详细三档配额对比与日区 / 美区 / iOS 三渠道 30 天质保开通说明：
 - [Google Antigravity（反重力）报错用不了完整排查手册](https://aiytw.com/guide/google-antigravity-baocuo-kalu-429-jiejue)
+- [Gemini 日区、美区和 iOS 代充三渠道实时对比](https://aiytw.com/guide/gemini-riqu-meiqu-ios-daichong-quebie)
+- [Gemini 充值前 Google 支付资料怎么删除](https://aiytw.com/guide/google-zhifu-ziliao-zenme-shanchu-gemini)
+- [Gemini 账号被封或订阅没生效排查与防封说明](https://aiytw.com/guide/gemini-bei-feng-dingyue-meishengxiao-zenme-ban)
 - [Gemini Pro、Google AI Ultra 5x 和 20x 怎么选](https://aiytw.com/guide/gemini-ultra-5x-20x-zenme-xuan)
-- [Gemini 学生认证与 Pro / Ultra 差异对比](https://aiytw.com/guide/gemini-xuesheng-renzheng-yu-pro-ultra-duibi)
-- [Gemini 会员代充（Pro / Ultra 5x / 20x，支持反重力）](https://aiytw.com/products/gemini)
+- [Gemini 日区官网直充（Pro / Ultra 5x / 20x，支持反重力）](https://aiytw.com/products/gemini-rb)

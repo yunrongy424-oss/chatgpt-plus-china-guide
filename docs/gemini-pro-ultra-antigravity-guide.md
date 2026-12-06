@@ -40,11 +40,11 @@ Google 目前面向个人用户的 Gemini 付费订阅分为三档：**Google AI
 ### 方式 1：Google 官方自行订阅
 如果你拥有可用的境外信用卡或绑定了外币支付方式的 Google Play 账号，且账号归属地区支持对应套餐，可直接在 Google One / Gemini 官网按官方美元月费开通。
 
-### 方式 2：通过 iOS 渠道代充卡密自行兑换
-如果手头没有合适的境外卡，也可以通过支持国内支付的第三方独立服务（例如 [Gemini 会员代充专区（Pro / Ultra 5x / 20x）](https://aiytw.com/products/gemini)）选购对应档位的 iOS 渠道卡密自行兑换到自己的 Google 账号：
-- **规格齐全**：支持 **Gemini pro（20 美元套餐）**、**gemini AI Ultra 5x（100 美元套餐）**、**gemini AI Ultra 20x（200 美元套餐）** 三档；
-- **交付方式**：人工交付，拍下后 3 分钟内发卡密，由本人自行兑换，无需交出 Google 密码；
-- **质保与付款**：iOS 渠道充值，质保 30 天；单件支持免登录填写联系邮箱用支付宝直付，也支持登录后用 USDT / 余额付款。
+### 方式 2：通过日区 / 美区官网直充或 iOS 内购渠道代充
+如果手头没有合适的境外卡，也可以通过支持国内支付的第三方独立服务按账号状态任选三条渠道：
+- **日区 / 美区官网直充**（[Gemini 日区](https://aiytw.com/products/gemini-rb) / [Gemini 美区](https://aiytw.com/products/gemini-us)）：覆盖 **Google AI Pro**、**Ultra 5x**、**Ultra 20x** 三档，日区可看账单，两者均支持同区找售后补差价升级；充值前请先删除该 Google 账号原有支付资料（步骤见 [Google 支付资料删除指南](https://aiytw.com/guide/google-zhifu-ziliao-zenme-shanchu-gemini)）。
+- **iOS 内购渠道**（[Gemini iOS 内购](https://aiytw.com/products/gemini-ios)）：无需删网页支付资料，但仅限免费 Google 账号，不可覆盖原有充值且订阅期内无法升级。
+- **质保与付款**：三条渠道均质保订阅 30 天（不可破甲、反代、多人共用，违规导致封号不质保），单件支持免登录填邮箱支付宝直付或登录后 USDT / 余额付款。三渠道实时价格对比见：[Gemini 日区、美区和 iOS 代充有什么区别](https://aiytw.com/guide/gemini-riqu-meiqu-ios-daichong-quebie)。
 
 ---
 

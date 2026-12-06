@@ -18,7 +18,7 @@
 
 ## 二、一句结论对号入座
 
-1. **零基础入门、看重中文聊天舒服自然** → 优先选 **Gemini Pro**（详见 [Gemini 会员开通与反重力说明](https://aiytw.com/guide/gemini-huiyuan-zenme-kaitong) / [Gemini Pro & Ultra 商品页](https://aiytw.com/products/gemini)）。
+1. **零基础入门、看重中文聊天舒服自然** → 优先选 **Gemini Pro**（详见 [Gemini 会员开通与反重力说明](https://aiytw.com/guide/gemini-huiyuan-zenme-kaitong) / [Gemini 日区/美区/iOS 三渠道实时对比](https://aiytw.com/guide/gemini-riqu-meiqu-ios-daichong-quebie) / [Gemini 日区主入口](https://aiytw.com/products/gemini-rb)）。
 2. **看重画图排版、多模态全能办公与低价区高性价比** → 优先选 **ChatGPT Plus**（学生党可看 [美区半价 10 美元攻略](https://aiytw.com/guide/chatgpt-plus-meiqu-banjia-10-meiyuan-gonglue)，老账号可看 [ChatGPT 菲区代充](https://aiytw.com/products/chatgpt-plus-cdk)）。
 3. **专业程序员改超大型代码库** → 再考虑 **Claude Pro**，但务必提前掂量风控封号风险，不要把重要资料单点存在账号里。
 
