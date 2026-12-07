@@ -119,6 +119,7 @@
 - 🌍 [Fixing Google Antigravity "Not Available in Your Region" & Choosing Gemini Pro vs Ultra (5x / 20x)](./docs/en/google-antigravity-region-fix.md)
 - ⚖️ [2026 AI Membership Comparison: ChatGPT Plus/Pro vs Gemini Pro/Ultra vs Grok](./docs/en/chatgpt-gemini-grok-comparison-2026.md)
 - 🍪 [How to Extract the `sso` Cookie on `grok.com` Safely Without Sharing Passwords](./docs/en/grok-sso-cookie-guide.md)
+- 🍎 [Using a US Apple ID Safely on iOS: App Store vs iCloud Isolation Checklist](./docs/en/us-apple-id-app-store-security.md)
 ---
 
 ## 六、下单与账号安全自查清单（7 条）
@@ -147,8 +148,12 @@
 - [AI CLI & IDE Troubleshooting Handbook（Read the Docs 在线排障文档站）](https://ai-cli-troubleshooting-docs.readthedocs.io/zh-cn/latest/)
 - [2026 AI 编程报错码速查与会员费用计算器（Cloudflare Pages 交互工具）](https://ai-error-code-lookup.pages.dev/)
 - [ChatGPT 支付拒付诊断 & `/api/auth/session` 本地校验器（Netlify 免费工具）](https://chatgpt-payment-session-debugger.netlify.app/)
-- [2026 Global AI Subscriptions & CLI Quota Matrix（Codeberg Pages 中英对照站）](https://ayai.codeberg.page/)（源码镜像：[codeberg.org/AYai/pages](https://codeberg.org/AYai/pages)）
-- [2026 AI 账号安全加固 & 美区 Apple ID 防锁机互动自检清单（Neocities 纯静态清单）](https://ai-security-checklist.neocities.org/)
+- [2026 AI 开发者订阅排障与 Gemini 三渠道速查站（Google Sites 专题页）](https://sites.google.com/view/ai-dev-preflight-2026)
+- [2026 ChatGPT Plus/Pro、Gemini 三渠道与 Grok 选型避坑笔记（Google Blogger）](https://ai-dev-notes-2026.blogspot.com/2026/12/2026-chatgpt-plusprogemini-grok.html)
 - [2026 Google Antigravity 改区核查 & Grok sso Cookie 速查卡（Hugging Face Static Space）](https://ayai-dev-antigravity-grok-quickref.static.hf.space/)（Space 主页：[huggingface.co/spaces/ayai-dev/antigravity-grok-quickref](https://huggingface.co/spaces/ayai-dev/antigravity-grok-quickref)）
+- [2026 Global AI Subscriptions & CLI Quota Matrix（Codeberg 开源镜像）](https://codeberg.org/AYai/pages)（Pages 预览：[ayai.codeberg.page](https://ayai.codeberg.page/)）
+- [2026 OpenAI Codex CLI & Google Antigravity 日文排障实录（Qiita）](https://qiita.com/ayai_dev/items/00f9fc585b18a872aa93)
+- [2026 Codex Pro 100/200/500 与 Gemini 支付资料清理笔记（Write.as）](https://write.as/c2caqsn752g9e.md)
+- [2026 Gemini 三渠道、Google 支付资料清理与 Codex Pro 选型简报（Telegraph）](https://telegra.ph/2026-AI-%E5%BC%80%E5%8F%91%E8%80%85%E8%AE%A2%E9%98%85%E6%8E%92%E9%9A%9C%E7%AC%94%E8%AE%B0Gemini-%E4%B8%89%E6%B8%A0%E9%81%93Google-%E6%94%AF%E4%BB%98%E8%B5%84%E6%96%99%E6%B8%85%E7%90%86%E4%B8%8E-Codex-Pro-%E9%80%89%E5%9E%8B-12-06)
 
 > 如果本指南帮你避开了支付或报错坑，欢迎点一个 Star 收藏备用；遇到新的报错场景也欢迎提 Issue 补充。
