@@ -120,6 +120,7 @@
 - ⚖️ [2026 AI Membership Comparison: ChatGPT Plus/Pro vs Gemini Pro/Ultra vs Grok](./docs/en/chatgpt-gemini-grok-comparison-2026.md)
 - 🍪 [How to Extract the `sso` Cookie on `grok.com` Safely Without Sharing Passwords](./docs/en/grok-sso-cookie-guide.md)
 - 🍎 [Using a US Apple ID Safely on iOS: App Store vs iCloud Isolation Checklist](./docs/en/us-apple-id-app-store-security.md)
+- 📱 [Fixing Google Play OR-CCSEH-21 / OR-HDT-01 When Subscribing to ChatGPT Plus or Gemini (2026)](./docs/en/google-play-or-ccseh-21-fix.md)
 ---
 
 ## 六、下单与账号安全自查清单（7 条）
