@@ -154,6 +154,11 @@
 - [ChatGPT 埃区代充和菲区代充有什么区别？](https://aiytw.com/guide/chatgpt-feiqu-aiqu-daichong-quebie)
 - [Codex 手机验证收不到验证码怎么办：排查与换号说明](https://aiytw.com/guide/codex-shouji-yanzheng-shoubudao-ma)
 - [codex-clean：开源免费一键还原 OpenAI Codex 官方配置桌面端 / CLI（清理 DeepSeek 与中转站注入）](https://yunrongy424-oss.github.io/codex-clean/)（源码：[github.com/yunrongy424-oss/codex-clean](https://github.com/yunrongy424-oss/codex-clean) · PyPI 官方包：[pypi.org/project/codex-clean](https://pypi.org/project/codex-clean/)）
+- [AI CLI & ChatGPT Billing Troubleshooting (2026)（GitBook 英文技术知识库）](https://ayai-dev.gitbook.io/ai-cli-and-chatgpt-billing-troubleshooting-2026)
+- [OpenAI Codex 5-Hour Quota Optimization & GPT-6.3 Rumor Fact-Check（Velog 英文开发者专栏）](https://velog.io/@yunrongy424-oss/OpenAI-Codex-5-Hour-Quota-Optimization-MCP-Hygiene-Fact-Checking-GPT-6.3-Rumors-Dec-2026)
+- [GPT-6.2 vs GPT-6.3 Rumors & Codex 5-Hour Quota Playbook（Mataroa 纯 HTML 笔记）](https://ayaidev.mataroa.blog/blog/gpt-6-3-rumors-codex-5-hour-quota-playbook-2026/)
+- [2026 Codex 5-Hour Quota & GPT-6.3 Fact-Check Cheat Sheet（GitHub Gist）](https://gist.github.com/yunrongy424-oss/38491edd37d63f9328cc8be49ce9423f)
+- [2026 Codex Quota & GPT-6 Field Notes（Rentry 速查页）](https://rentry.co/codex-quota-gpt6-field-guide-2026)
 - [Fixing OpenAI Codex Relay Hijack & Google Antigravity 429 Errors（Velog 英文开发者专栏）](https://velog.io/@yunrongy424-oss/Fixing-OpenAI-Codex-Relay-Hijack-403-Custom-Provider-Label-Google-Antigravity-429-Errors)
 - [2026 Field Notes: Cleaning Codex Relay Overrides & Gemini Channel Rules（Mataroa 极简纯 HTML 笔记）](https://ayaidev.mataroa.blog/blog/2026-field-notes-cleaning-codex-relay-overrides-session-json-checks-gemini-channel-rules/)
 - [2026 ChatGPT / Google Play / Apple / Gemini 支付拒付错误码交互速查站（Firebase Hosting 工具页）](https://ai-payment-errors-2026-debe8.web.app/)
