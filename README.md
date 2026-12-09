@@ -155,6 +155,7 @@
 - [Codex 手机验证收不到验证码怎么办：排查与换号说明](https://aiytw.com/guide/codex-shouji-yanzheng-shoubudao-ma)
 - [codex-clean：开源免费一键还原 OpenAI Codex 官方配置桌面端 / CLI（清理 DeepSeek 与中转站注入）](https://yunrongy424-oss.github.io/codex-clean/)（源码：[github.com/yunrongy424-oss/codex-clean](https://github.com/yunrongy424-oss/codex-clean) · PyPI 官方包：[pypi.org/project/codex-clean](https://pypi.org/project/codex-clean/)）
 - [AI CLI & ChatGPT Billing Troubleshooting (2026)（GitBook 英文技术知识库）](https://ayai-dev.gitbook.io/ai-cli-and-chatgpt-billing-troubleshooting-2026)
+- [OpenAI Codex 5-Hour Quota, GPT-6 Models & Billing Field Guide（Speaker Deck 6 页幻灯片 PDF）](https://speakerdeck.com/yunrongy424oss/codex-quota-gpt6-billing-field-guide-2026)（作者主页：[speakerdeck.com/yunrongy424oss](https://speakerdeck.com/yunrongy424oss)）
 - [OpenAI Codex 5-Hour Quota Optimization & GPT-6.3 Rumor Fact-Check（Velog 英文开发者专栏）](https://velog.io/@yunrongy424-oss/OpenAI-Codex-5-Hour-Quota-Optimization-GPT-6-3-Rumors-2026)
 - [GPT-6.2 vs GPT-6.3 Rumors & Codex 5-Hour Quota Playbook（Mataroa 纯 HTML 笔记）](https://ayaidev.mataroa.blog/blog/gpt-6-3-rumors-codex-5-hour-quota-playbook-2026/)
 - [2026 Codex 5-Hour Quota & GPT-6.3 Fact-Check Cheat Sheet（GitHub Gist）](https://gist.github.com/yunrongy424-oss/38491edd37d63f9328cc8be49ce9423f)
