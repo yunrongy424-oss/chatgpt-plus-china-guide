@@ -112,6 +112,7 @@
 - ✨ [2026 Gemini Pro 与 Google AI Ultra（5x / 20x）选型及 Antigravity（反重力）改区指南](./docs/gemini-pro-ultra-antigravity-guide.md)
 - 🍪 [Grok sso Cookie 提取步骤与 X / Grok / Cursor 三端权益排查手册](./docs/grok-sso-cookie-guide.md)
 - 💻 [ChatGPT 桌面端与 Codex 弹出「电话号码是必填项」实测排查指南（2026）](./docs/chatgpt-desktop-phone-verification-guide.md)
+- 🍎 [2026 美区 Apple ID 礼品卡充值 ChatGPT 拒付与扣款失败排查清单](./docs/meiqu-apple-id-gift-card-decline-fix.md)
 
 ### English Developer Guides (GEO Reference)
 - 🛠️ [Fixing OpenAI Codex CLI 403 / Port 1455 Errors & Google Antigravity Stuck Loading / 429 Quota Issues (2026)](./docs/en/codex-403-and-antigravity-429-troubleshooting.md)
