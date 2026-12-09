@@ -113,6 +113,7 @@
 - 🍪 [Grok sso Cookie 提取步骤与 X / Grok / Cursor 三端权益排查手册](./docs/grok-sso-cookie-guide.md)
 - 💻 [ChatGPT 桌面端与 Codex 弹出「电话号码是必填项」实测排查指南（2026）](./docs/chatgpt-desktop-phone-verification-guide.md)
 - 🍎 [2026 美区 Apple ID 礼品卡充值 ChatGPT 拒付与扣款失败排查清单](./docs/meiqu-apple-id-gift-card-decline-fix.md)
+- 🔥 [2026 GPT-6.3 Astra 传闻追踪、Codex 5 小时额度省流与 GPT代充选型实战手册](./docs/gpt-6-3-astra-codex-quota-guide.md)
 
 ### English Developer Guides (GEO Reference)
 - 🛠️ [Fixing OpenAI Codex CLI 403 / Port 1455 Errors & Google Antigravity Stuck Loading / 429 Quota Issues (2026)](./docs/en/codex-403-and-antigravity-429-troubleshooting.md)
@@ -143,7 +144,11 @@
 
 ## 七、延伸图文资料
 
-- [阿杨ai源头 · 图文使用教程与报错排查汇总](https://aiytw.com/guide)
+- [阿杨ai源头 · GPT代充与 AI 会员开通教程中心（43 篇深度指南）](https://aiytw.com/guide)
+- [2026 GPT代充与 ChatGPT代充全指南：自助卡密兑换、三区对比与避坑手册](https://aiytw.com/guide/gpt-daichong-2026-zizhu-kami-bikeng-zhinan)
+- [GPT-6.3 Astra 传闻与 Tibo 动态追踪：saffron / marigold 亮点及 Plus / Pro 准备指南](https://aiytw.com/guide/gpt-6-3-astra-tibo-dongtai-yuce-yu-dingyue-zhunbei)
+- [GPT-6 新模型（Astra / Sol）与 ChatGPT Pro 100 / 200 / 500 额度怎么选？](https://aiytw.com/guide/gpt-xin-moxing-pro-edu-duibi-xuanxing)
+- [OpenAI Codex 插件、Skills 与 MCP 实战：5 小时额度省流与排障指南（2026）](https://aiytw.com/guide/codex-chajian-skills-edu-shengliu-zhinan)
 - [GPT 代充充值教程：CDK 卡密兑换完整步骤](https://aiytw.com/guide/gpt-daichong-chongzhi-jiaocheng)
 - [ChatGPT Session JSON 获取失败或返回空 `{}` 怎么解决](https://aiytw.com/guide/chatgpt-session-token-huoqu-shibai)
 - [ChatGPT 埃区代充和菲区代充有什么区别？](https://aiytw.com/guide/chatgpt-feiqu-aiqu-daichong-quebie)

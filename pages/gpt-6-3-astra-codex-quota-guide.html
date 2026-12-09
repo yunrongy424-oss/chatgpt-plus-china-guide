@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026 GPT-6.3 Astra 传闻追踪、Codex 5 小时额度省流与 GPT代充选型实战手册 | AI 实操手册</title>
+  <meta name="description" content="更新日期：2026-12-10 · 本文汇总 2026 年 12 月 OpenAI 最新动态（gpt-saffron / gpt-marigold 内部代号与 Tibo 推文追踪）、ChatGPT Plus 与 Pro 100/200/500 额度选型，以及 Codex Plugins / Skills / " />
+  <meta name="robots" content="index, follow" />
+  <meta name="google-site-verification" content="98qVasoBQAaUECG9Wx-TbvaOnlFNq9hcIv6ka0gFcAQ" />
+  <link rel="canonical" href="https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/pages/gpt-6-3-astra-codex-quota-guide.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="2026 GPT-6.3 Astra 传闻追踪、Codex 5 小时额度省流与 GPT代充选型实战手册 | AI 实操手册" />
+  <meta property="og:description" content="更新日期：2026-12-10 · 本文汇总 2026 年 12 月 OpenAI 最新动态（gpt-saffron / gpt-marigold 内部代号与 Tibo 推文追踪）、ChatGPT Plus 与 Pro 100/200/500 额度选型，以及 Codex Plugins / Skills / " />
+  <meta property="og:url" content="https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/pages/gpt-6-3-astra-codex-quota-guide.html" />
+  <style>
+:root { --bg:#faf8f4; --card:#ffffff; --ink:#1b1d1b; --sub:#5c5b55; --line:#e6e0d4; --brand:#2f6f4e; --brand-soft:#edf7f1; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei","PingFang SC",sans-serif; background:var(--bg); color:var(--ink); line-height:1.72; }
+header.site-nav { background:#fff; border-bottom:1px solid var(--line); position:sticky; top:0; z-index:10; }
+.nav-inner { max-width:940px; margin:0 auto; padding:14px 20px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; }
+.brand-link { font-weight:800; color:var(--ink); text-decoration:none; font-size:17px; }
+.nav-links { display:flex; flex-wrap:wrap; gap:16px; font-size:14px; }
+.nav-links a { color:var(--brand); text-decoration:none; font-weight:600; }
+.nav-links a:hover { text-decoration:underline; }
+main { max-width:940px; margin:28px auto 64px; padding:0 20px; }
+article { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:32px 36px; box-shadow:0 8px 28px -18px rgba(0,0,0,0.12); }
+@media (max-width:640px) { article { padding:22px 18px; } }
+h1 { font-size:28px; line-height:1.3; margin-top:0; }
+h2 { font-size:21px; margin-top:32px; padding-bottom:8px; border-bottom:1px solid var(--line); }
+h3 { font-size:17px; margin-top:24px; }
+a { color:var(--brand); }
+blockquote { margin:18px 0; padding:14px 18px; border-left:4px solid var(--brand); background:var(--brand-soft); border-radius:0 10px 10px 0; color:#2b3a32; }
+code { background:#f2efe8; padding:2px 6px; border-radius:5px; font-family:Consolas,Menlo,monospace; font-size:0.9em; }
+pre { background:#181b19; color:#eef2ef; padding:16px 18px; border-radius:10px; overflow-x:auto; }
+pre code { background:none; padding:0; color:inherit; }
+.table-wrap { overflow-x:auto; margin:18px 0; }
+table { width:100%; border-collapse:collapse; font-size:14.5px; }
+th, td { border:1px solid var(--line); padding:10px 12px; text-align:left; }
+th { background:#f5f2eb; font-weight:700; }
+hr { border:none; border-top:1px solid var(--line); margin:28px 0; }
+.doc-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px; margin:20px 0; }
+.doc-card { display:block; padding:16px 18px; background:#fff; border:1px solid var(--line); border-radius:12px; text-decoration:none; color:var(--ink); transition:border-color .15s; }
+.doc-card:hover { border-color:var(--brand); }
+.doc-card .tag { display:inline-block; font-size:12px; font-weight:700; color:var(--brand); background:var(--brand-soft); padding:2px 8px; border-radius:999px; margin-bottom:6px; }
+.doc-card .title { font-weight:700; font-size:15.5px; line-height:1.4; }
+.community-box { margin-top:28px; padding:20px 24px; background:#f5f9f6; border:1px solid #cce3d5; border-radius:14px; }
+.community-box h2 { margin-top:0; border:none; padding-bottom:0; font-size:18px; }
+footer { max-width:940px; margin:0 auto 40px; padding:0 20px; font-size:13px; color:var(--sub); text-align:center; }
+</style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"2026 GPT-6.3 Astra 传闻追踪、Codex 5 小时额度省流与 GPT代充选型实战手册","description":"更新日期：2026-12-10 · 本文汇总 2026 年 12 月 OpenAI 最新动态（gpt-saffron / gpt-marigold 内部代号与 Tibo 推文追踪）、ChatGPT Plus 与 Pro 100/200/500 额度选型，以及 Codex Plugins / Skills / ","inLanguage":"zh-CN","url":"https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/pages/gpt-6-3-astra-codex-quota-guide.html","dateModified":"2026-12-09","publisher":{"@type":"Organization","name":"AI 订阅与排障实操手册","url":"https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/"}}</script>
+</head>
+<body>
+  <header class="site-nav">
+    <div class="nav-inner">
+      <a class="brand-link" href="https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/">AI 订阅与排障实操手册 (2026)</a>
+      <nav class="nav-links">
+        <a href="https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/">首页目录</a>
+        <a href="https://github.com/yunrongy424-oss/chatgpt-plus-china-guide" target="_blank" rel="noopener">GitHub 源码</a>
+        <a href="https://aiytw.com/guide" target="_blank" rel="noopener">图文教程中心</a>
+        <a href="https://aiytw.com/" target="_blank" rel="noopener">阿杨ai源头</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <article>
+      <h1>2026 GPT-6.3 Astra 传闻追踪、Codex 5 小时额度省流与 GPT代充选型实战手册</h1>
+<blockquote><strong>更新日期</strong>：2026-12-10 · 本文汇总 2026 年 12 月 OpenAI 最新动态（<code>gpt-saffron</code> / <code>gpt-marigold</code> 内部代号与 Tibo 推文追踪）、ChatGPT Plus 与 Pro 100/200/500 额度选型，以及 Codex Plugins / Skills / MCP 省流实操清单。完整图文目录与实时三区对照请查看 <a href="https://aiytw.com/guide" target="_blank" rel="noopener">阿杨ai源头 GPT代充与 AI 会员开通教程中心</a>。</blockquote>
+<hr />
+<h2>一、GPT-6.3 Astra 事实核查与社区看点（截至 2026-12-10）</h2>
+<ol>
+<li><strong>官网正式口径</strong>：截至 2026 年 12 月 10 日，OpenAI 官网、模型卡片与 API 目录尚未官宣 <code>GPT-6.3 Astra</code>，当前在售正式旗舰仍为 11 月 17 日上线的 <strong>GPT-6.2 Astra</strong> 与 <strong>GPT-6.2 Sol</strong>。</li>
+<li><strong>三大热议线索</strong>：</li>
+</ol>
+<ul>
+<li>第三方开发工具（如 Amp CLI）构建包中曾先后检出 <code>gpt-saffron</code> 与 <code>gpt-marigold</code> 内部占位代号，并在 12 月 8 日后的新版本中被迅速移除；</li>
+<li>多位 Codex 开发者反馈后端路由在未切换选项时速度更快、Token 消耗更紧凑，引发灰度暗测猜测；</li>
+<li>OpenAI 产品负责人 <strong>Tibo（@thsottiaux）</strong> 在相关实测帖下的简短互动进一步推高了社区关注度。</li>
+</ul>
+<ol>
+<li><strong>避坑提醒</strong>：在官方正式放出新版本前，任何号称“提前解锁 GPT-6.3 抢先版”的第三方中转站均缺乏官方接口支撑。</li>
+</ol>
+<p>👉 深度时间线、放量规律与防假冒中转排查：<a href="https://aiytw.com/guide/gpt-6-3-astra-tibo-dongtai-yuce-yu-dingyue-zhunbei" target="_blank" rel="noopener">GPT-6.3 Astra 传闻与 Tibo 动态追踪：saffron / marigold 亮点及 Plus / Pro 准备指南</a></p>
+<hr />
+<h2>二、ChatGPT Go / Plus / Pro 100 / 200 / 500 额度怎么选？</h2>
+<div class="table-wrap"><table><thead><tr>
+<th>订阅档位</th>
+<th>限流结构</th>
+<th>核心定位与适用场景</th>
+</tr></thead><tbody>
+<tr>
+<td><strong>ChatGPT Go</strong></td>
+<td>基础窗口限流</td>
+<td>埃区独有轻量入门档，适合日常写作与基础问答</td>
+</tr>
+<tr>
+<td><strong>ChatGPT Plus</strong></td>
+<td>5 小时滚动共享池 + 周限额</td>
+<td>个人办公与轻中度开发主力，网页对话/生图/Codex 共用额度池</td>
+</tr>
+<tr>
+<td><strong>ChatGPT Pro 100</strong></td>
+<td><strong>无 5 小时短窗限制</strong></td>
+<td>约 Plus 5 倍容量，适合每天写代码 2–4 小时、频繁撞 5 小时限流的开发者</td>
+</tr>
+<tr>
+<td><strong>ChatGPT Pro 200</strong></td>
+<td><strong>无 5 小时短窗限制</strong></td>
+<td>更大 Work 与 Codex 容量，支持 <strong>GPT-6.2 Sol Ultrafast</strong> 极速模式</td>
+</tr>
+<tr>
+<td><strong>ChatGPT Pro 500</strong></td>
+<td><strong>无 5 小时短窗限制</strong></td>
+<td>约 Plus 25 倍顶配容量，全面支持 Astra 与 Sol Ultrafast 极速输出</td>
+</tr>
+</tbody></table></div>
+<p>👉 详细选档与菲/埃/智利三区实时价格对比：<a href="https://aiytw.com/guide/gpt-xin-moxing-pro-edu-duibi-xuanxing" target="_blank" rel="noopener">GPT-6 新模型（Astra / Sol）与 ChatGPT Pro 100 / 200 / 500 额度怎么选？</a></p>
+<hr />
+<h2>三、Codex CLI / 插件 / Skills / MCP 5 小时额度省流技巧</h2>
+<p>Codex 按<strong>推理时长 + 上下文体积（历史对话 + 读取文件 + <code>AGENTS.md</code>）+ MCP 工具返回文本长度</strong>综合计费：</p>
+<pre><code># 开工前查当前 5 小时窗口与周额度余量
+/status
+
+# 在终端底部开启常驻状态栏监控上下文占比
+/statusline
+
+# 完成一个阶段性子任务后压缩历史对话
+/compact
+
+# 切换到全新功能模块或新 Bug 时彻底重置上下文
+/new</code></pre>
+<ul>
+<li><strong>清理中转站残留劫持</strong>：若曾用过第三方中转脚本导致换回官号后仍报 <code>403 Forbidden</code> 或显示第三方模型名，可使用开源本地工具 <a href="https://pypi.org/project/codex-clean/" target="_blank" rel="noopener"><code>codex-clean</code></a>（<a href="https://github.com/yunrongy424-oss/codex-clean" target="_blank" rel="noopener">GitHub 源码</a>）一键备份并精准移除中转配置，同时完整保留 <code>[mcp_servers.*]</code>。</li>
+<li><strong>完整省流与插件配置手册</strong>：<a href="https://aiytw.com/guide/codex-chajian-skills-edu-shengliu-zhinan" target="_blank" rel="noopener">OpenAI Codex 插件、Skills 与 MCP 实战：5 小时额度省流与排障指南（2026）</a></li>
+</ul>
+<hr />
+<h2>四、国内自助卡密 GPT代充与避坑总纲</h2>
+<ul>
+<li>免交账号密码，付款自动发放 CDK 卡密，通过浏览器 Session JSON 约 30 秒自助直开到个人账号；</li>
+<li>支持菲区、埃区（含 Go）、智利区同区补差价升级与 30 天订阅质保，预算敏感也可对比半价成品 Plus；</li>
+<li>完整避坑验真清单与操作指引：<a href="https://aiytw.com/guide/gpt-daichong-2026-zizhu-kami-bikeng-zhinan" target="_blank" rel="noopener">2026 GPT代充与 ChatGPT代充全指南：自助卡密兑换、三区对比与避坑手册</a></li>
+</ul>
+<h3>关联开源文档与工具镜像（Tier-2 索引）</h3>
+<ul>
+<li><a href="https://pypi.org/project/codex-clean/" target="_blank" rel="noopener">PyPI 官方包：codex-clean</a></li>
+<li><a href="https://velog.io/@yunrongy424-oss/Fixing-OpenAI-Codex-Relay-Hijack-403-Custom-Provider-Label-Google-Antigravity-429-Errors" target="_blank" rel="noopener">Velog 英文排障长文：Fixing OpenAI Codex Relay Hijack &amp; Antigravity 429</a></li>
+<li><a href="https://ayaidev.mataroa.blog/blog/2026-field-notes-cleaning-codex-relay-overrides-session-json-checks-gemini-channel-rules/" target="_blank" rel="noopener">Mataroa 技术笔记：Cleaning Codex Relay Overrides &amp; Session JSON Checks</a></li>
+<li><a href="https://ai-cli-troubleshooting-docs.readthedocs.io/" target="_blank" rel="noopener">Read the Docs 技术文档库</a></li>
+</ul>
+      
+      <section class="community-box">
+        <h2>延伸阅读与原站指南</h2>
+        <ul>
+          <li><a href="https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/">← 返回中英双语文档总目录</a></li>
+          <li><a href="https://aiytw.com/guide" target="_blank" rel="noopener">阿杨ai源头 · 完整 AI 订阅与报错排查图文库</a></li>
+          <li><a href="https://aiytw.com/" target="_blank" rel="noopener">阿杨ai源头主页（ChatGPT / Gemini / Grok / Codex 接码）</a></li>
+        </ul>
+      </section>
+    </article>
+  </main>
+  <footer>
+    <p>开源中英双语 AI 订阅与排障知识库（独立第三方技术整理，非 OpenAI / Google / xAI / Apple 官方） · <a href="https://aiytw.com/guide" target="_blank" rel="noopener">更多完整教程</a></p>
+  </footer>
+</body>
+</html>
