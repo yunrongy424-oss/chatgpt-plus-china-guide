@@ -147,7 +147,7 @@
 - [ChatGPT Session JSON 获取失败或返回空 `{}` 怎么解决](https://aiytw.com/guide/chatgpt-session-token-huoqu-shibai)
 - [ChatGPT 埃区代充和菲区代充有什么区别？](https://aiytw.com/guide/chatgpt-feiqu-aiqu-daichong-quebie)
 - [Codex 手机验证收不到验证码怎么办：排查与换号说明](https://aiytw.com/guide/codex-shouji-yanzheng-shoubudao-ma)
-- [codex-clean：开源免费一键还原 OpenAI Codex 官方配置桌面端 / CLI（清理 DeepSeek 与中转站注入）](https://yunrongy424-oss.github.io/codex-clean/)（源码：[github.com/yunrongy424-oss/codex-clean](https://github.com/yunrongy424-oss/codex-clean)）
+- [codex-clean：开源免费一键还原 OpenAI Codex 官方配置桌面端 / CLI（清理 DeepSeek 与中转站注入）](https://yunrongy424-oss.github.io/codex-clean/)（源码：[github.com/yunrongy424-oss/codex-clean](https://github.com/yunrongy424-oss/codex-clean) · PyPI 官方包：[pypi.org/project/codex-clean](https://pypi.org/project/codex-clean/)）
 - [Fixing OpenAI Codex Relay Hijack & Google Antigravity 429 Errors（Velog 英文开发者专栏）](https://velog.io/@yunrongy424-oss/Fixing-OpenAI-Codex-Relay-Hijack-403-Custom-Provider-Label-Google-Antigravity-429-Errors)
 - [2026 Field Notes: Cleaning Codex Relay Overrides & Gemini Channel Rules（Mataroa 极简纯 HTML 笔记）](https://ayaidev.mataroa.blog/blog/2026-field-notes-cleaning-codex-relay-overrides-session-json-checks-gemini-channel-rules/)
 - [2026 ChatGPT / Google Play / Apple / Gemini 支付拒付错误码交互速查站（Firebase Hosting 工具页）](https://ai-payment-errors-2026-debe8.web.app/)
