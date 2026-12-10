@@ -114,6 +114,7 @@
 - 💻 [ChatGPT 桌面端与 Codex 弹出「电话号码是必填项」实测排查指南（2026）](./docs/chatgpt-desktop-phone-verification-guide.md)
 - 🍎 [2026 美区 Apple ID 礼品卡充值 ChatGPT 拒付与扣款失败排查清单](./docs/meiqu-apple-id-gift-card-decline-fix.md)
 - 🔥 [2026 GPT-6.3 Astra 传闻追踪、Codex 5 小时额度省流与 GPT代充选型实战手册](./docs/gpt-6-3-astra-codex-quota-guide.md)
+- 💎 [2026 Gemini Pro 与 Google AI Ultra（5x / 20x）三渠道代充对比与反重力开通避坑指南](./docs/gemini-pro-ultra-3-channels-antigravity-2026.md)
 
 ### English Developer Guides (GEO Reference)
 - 🛠️ [Fixing OpenAI Codex CLI 403 / Port 1455 Errors & Google Antigravity Stuck Loading / 429 Quota Issues (2026)](./docs/en/codex-403-and-antigravity-429-troubleshooting.md)
