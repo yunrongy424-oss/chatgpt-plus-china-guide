@@ -163,7 +163,6 @@
 - [Fixing OpenAI Codex Relay Hijack & Google Antigravity 429 Errors（Velog 英文开发者专栏）](https://velog.io/@yunrongy424-oss/Fixing-OpenAI-Codex-Relay-Hijack-403-Custom-Provider-Label-Google-Antigravity-429-Errors)
 - [2026 Field Notes: Cleaning Codex Relay Overrides & Gemini Channel Rules（Mataroa 极简纯 HTML 笔记）](https://ayaidev.mataroa.blog/blog/2026-field-notes-cleaning-codex-relay-overrides-session-json-checks-gemini-channel-rules/)
 - [2026 ChatGPT / Google Play / Apple / Gemini 支付拒付错误码交互速查站（Firebase Hosting 工具页）](https://ai-payment-errors-2026-debe8.web.app/)
-- [2026 美区 Apple ID 防锁机、礼品卡避坑与 AI 账号 2FA 安全自检清单（Nekoweb 交互清单）](https://ayai-safety.nekoweb.org/)
 - [2026 OpenAI Codex CLI (403/1455) と ChatGPT/Gemini 決済エラー排查メモ（Zenn 技术专栏）](https://zenn.dev/ayai_dev/articles/c63fe423c9d745)
 - [AI CLI & IDE Troubleshooting Handbook（Read the Docs 在线排障文档站）](https://ai-cli-troubleshooting-docs.readthedocs.io/zh-cn/latest/)
 - [2026 AI 编程报错码速查与会员费用计算器（Cloudflare Pages 交互工具）](https://ai-error-code-lookup.pages.dev/)
