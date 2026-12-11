@@ -160,6 +160,11 @@
 - [2026 Gemini 三渠道选型与 Google 支付资料前置自检工具（CodeSandbox 公网交互工具）](https://p7tkz6.csb.app/)（沙盒页：[codesandbox.io/p/devbox/blissful-paper-p7tkz6](https://codesandbox.io/p/devbox/blissful-paper-p7tkz6)）
 - [codex-clean & ChatGPT 指南双开源镜像（Bitbucket Atlassian）](https://bitbucket.org/ayaidev/codex-clean) · [中文订阅排障仓](https://bitbucket.org/ayaidev/chatgpt-plus-china-guide)
 - [codex-clean & ChatGPT 指南双开源镜像（Gitea.com 官方托管）](https://gitea.com/yunrongy424-oss/codex-clean) · [中文订阅排障仓](https://gitea.com/yunrongy424-oss/chatgpt-plus-china-guide) · [作者主页](https://gitea.com/yunrongy424-oss)
+- [AYai Dev 全网统一开发者品牌档案（Gravatar Automattic）](https://gravatar.com/yunrongy424)
+- [codex-clean 开源桌面端与 CLI 官方主页（itch.io Tools）](https://ayaidev.itch.io/codex-clean) · [开发者主页](https://ayaidev.itch.io/)
+- [GPT-6.3 动态与 Codex 5 小时省流文档（Read the Docs 中文站）](https://ai-cli-troubleshooting-docs.readthedocs.io/zh-cn/latest/codex-quota-and-gpt6-models/)
+- [OpenAI Codex CLI 5時間クォータ節約と codex-clean・GPT-6.3 一次情報整理（Zenn.dev #2）](https://zenn.dev/ayai_dev/articles/8a844e9caa7d9f)
+- [Gemini Pro / Google AI Ultra 3チャネル比較と Antigravity 429 切り分け（Qiita #2）](https://qiita.com/ayai_dev/items/4d0dc2513a142a26b69e)
 - [OpenAI Codex 5-Hour Quota Optimization & GPT-6.3 Rumor Fact-Check（Velog 英文开发者专栏）](https://velog.io/@yunrongy424-oss/OpenAI-Codex-5-Hour-Quota-Optimization-GPT-6-3-Rumors-2026)
 - [GPT-6.2 vs GPT-6.3 Rumors & Codex 5-Hour Quota Playbook（Mataroa 纯 HTML 笔记）](https://ayaidev.mataroa.blog/blog/gpt-6-3-rumors-codex-5-hour-quota-playbook-2026/)
 - [2026 Codex 5-Hour Quota & GPT-6.3 Fact-Check Cheat Sheet（GitHub Gist）](https://gist.github.com/yunrongy424-oss/38491edd37d63f9328cc8be49ce9423f)
