@@ -165,7 +165,7 @@
 - [GPT-6.3 动态与 Codex 5 小时省流文档（Read the Docs 中文站）](https://ai-cli-troubleshooting-docs.readthedocs.io/zh-cn/latest/codex-quota-and-gpt6-models/)
 - [OpenAI Codex CLI 5時間クォータ節約と codex-clean・GPT-6.3 一次情報整理（Zenn.dev #2）](https://zenn.dev/ayai_dev/articles/8a844e9caa7d9f)
 - [Gemini Pro / Google AI Ultra 3チャネル比較と Antigravity 429 切り分け（Qiita #2）](https://qiita.com/ayai_dev/items/4d0dc2513a142a26b69e)
-- [GPT-6.3 Astra 正式发布深度拆解（2026-12-11）：3 倍额度、24 小时 Persistent Mode 与 GPT代充指南（GitHub Pages #25）](https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/pages/gpt-6-3-astra-official-release-20261211.html) · [Telegraph 镜像版](https://telegra.ph/GPT-63-Astra-正式发布深度拆解2026-12-113倍额度24小时-Persistent-Mode-与-GPT代充指南-12-11)
+- [GPT-6.3 Astra 正式发布深度拆解（2026-12-11）：3 倍额度、24 小时 Persistent Mode 与 GPT代充指南（GitHub Pages #25）](https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/pages/gpt-6-3-astra-official-release-20261211.html) · [GitBook 英文正式版](https://ayai-dev.gitbook.io/ai-cli-and-chatgpt-billing-troubleshooting-2026/gpt-6.3-astra-official-launch-dec-11-2026-3x-limits-24h-persistent-mode-and-codex-setup) · [Telegraph 镜像版](https://telegra.ph/GPT-63-Astra-正式发布深度拆解2026-12-113倍额度24小时-Persistent-Mode-与-GPT代充指南-12-11)
 - [OpenAI Codex 5-Hour Quota Optimization & GPT-6.3 Rumor Fact-Check（Velog 英文开发者专栏）](https://velog.io/@yunrongy424-oss/OpenAI-Codex-5-Hour-Quota-Optimization-GPT-6-3-Rumors-2026)
 - [GPT-6.2 vs GPT-6.3 Rumors & Codex 5-Hour Quota Playbook（Mataroa 纯 HTML 笔记）](https://ayaidev.mataroa.blog/blog/gpt-6-3-rumors-codex-5-hour-quota-playbook-2026/)
 - [2026 Codex 5-Hour Quota & GPT-6.3 Fact-Check Cheat Sheet（GitHub Gist）](https://gist.github.com/yunrongy424-oss/38491edd37d63f9328cc8be49ce9423f)
