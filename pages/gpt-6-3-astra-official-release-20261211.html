@@ -1,72 +1,143 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>GPT-6.3 Astra 正式发布深度拆解（2026-12-11）：3 倍额度、24 小时 Persistent Mode、原生音视频与 GPT代充指南</title>
-<meta name="description" content="OpenAI 于 2026 年 12 月 11 日正式发布 GPT-6.3 Astra：ChatGPT Plus 与 Pro 用量额度提升 3 倍、Codex 持久化自主模式支持 24 小时连续攻关、原生音视频理解与 25% 服务提速，附 Plus/Pro 选型与 codex-clean 清理指南。">
-<link rel="canonical" href="https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/pages/gpt-6-3-astra-official-release-20261211.html">
-<style>
-body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif; background:#faf9f6; color:#1f2328; margin:0; line-height:1.75; }
-main { max-width:880px; margin:32px auto; padding:28px 24px; background:#fff; border:1px solid #e6e3dc; border-radius:12px; }
-h1 { font-size:26px; line-height:1.35; margin-top:0; }
-h2 { font-size:20px; margin-top:28px; border-bottom:1px solid #eee; padding-bottom:6px; }
-table { width:100%; border-collapse:collapse; margin:16px 0; font-size:14px; }
-th, td { border:1px solid #e2dfd8; padding:10px 12px; text-align:left; vertical-align:top; }
-th { background:#f5f3ee; }
-code, pre { background:#f4f4f6; border-radius:6px; font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
-pre { padding:12px 14px; overflow-x:auto; }
-a { color:#0b66c3; text-decoration:none; }
-a:hover { text-decoration:underline; }
-.meta { font-size:13px; color:#57606a; margin-bottom:16px; }
-.callout { background:#f5f9ff; border-left:4px solid #0b66c3; padding:12px 16px; border-radius:6px; margin:16px 0; }
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GPT-6.3 Astra 正式发布深度拆解（2026-12-11）：3 倍额度、24 小时 Persistent Mode、原生音视频与 Plus / Pro 订阅指南 | AI 实操手册</title>
+  <meta name="description" content="发布核实时间：2026-12-12（OpenAI 官方已于 2026 年 12 月 11 日 正式发布 GPT-6.3 Astra，API 模型 ID：gpt-6.3-astra）" />
+  <meta name="robots" content="index, follow" />
+  <meta name="google-site-verification" content="98qVasoBQAaUECG9Wx-TbvaOnlFNq9hcIv6ka0gFcAQ" />
+  <link rel="canonical" href="https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/pages/gpt-6-3-astra-official-release-20261211.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="GPT-6.3 Astra 正式发布深度拆解（2026-12-11）：3 倍额度、24 小时 Persistent Mode、原生音视频与 Plus / Pro 订阅指南 | AI 实操手册" />
+  <meta property="og:description" content="发布核实时间：2026-12-12（OpenAI 官方已于 2026 年 12 月 11 日 正式发布 GPT-6.3 Astra，API 模型 ID：gpt-6.3-astra）" />
+  <meta property="og:url" content="https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/pages/gpt-6-3-astra-official-release-20261211.html" />
+  <style>
+:root { --bg:#faf8f4; --card:#ffffff; --ink:#1b1d1b; --sub:#5c5b55; --line:#e6e0d4; --brand:#2f6f4e; --brand-soft:#edf7f1; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei","PingFang SC",sans-serif; background:var(--bg); color:var(--ink); line-height:1.72; }
+header.site-nav { background:#fff; border-bottom:1px solid var(--line); position:sticky; top:0; z-index:10; }
+.nav-inner { max-width:940px; margin:0 auto; padding:14px 20px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; }
+.brand-link { font-weight:800; color:var(--ink); text-decoration:none; font-size:17px; }
+.nav-links { display:flex; flex-wrap:wrap; gap:16px; font-size:14px; }
+.nav-links a { color:var(--brand); text-decoration:none; font-weight:600; }
+.nav-links a:hover { text-decoration:underline; }
+main { max-width:940px; margin:28px auto 64px; padding:0 20px; }
+article { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:32px 36px; box-shadow:0 8px 28px -18px rgba(0,0,0,0.12); }
+@media (max-width:640px) { article { padding:22px 18px; } }
+h1 { font-size:28px; line-height:1.3; margin-top:0; }
+h2 { font-size:21px; margin-top:32px; padding-bottom:8px; border-bottom:1px solid var(--line); }
+h3 { font-size:17px; margin-top:24px; }
+a { color:var(--brand); }
+blockquote { margin:18px 0; padding:14px 18px; border-left:4px solid var(--brand); background:var(--brand-soft); border-radius:0 10px 10px 0; color:#2b3a32; }
+code { background:#f2efe8; padding:2px 6px; border-radius:5px; font-family:Consolas,Menlo,monospace; font-size:0.9em; }
+pre { background:#181b19; color:#eef2ef; padding:16px 18px; border-radius:10px; overflow-x:auto; }
+pre code { background:none; padding:0; color:inherit; }
+.table-wrap { overflow-x:auto; margin:18px 0; }
+table { width:100%; border-collapse:collapse; font-size:14.5px; }
+th, td { border:1px solid var(--line); padding:10px 12px; text-align:left; }
+th { background:#f5f2eb; font-weight:700; }
+hr { border:none; border-top:1px solid var(--line); margin:28px 0; }
+.doc-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px; margin:20px 0; }
+.doc-card { display:block; padding:16px 18px; background:#fff; border:1px solid var(--line); border-radius:12px; text-decoration:none; color:var(--ink); transition:border-color .15s; }
+.doc-card:hover { border-color:var(--brand); }
+.doc-card .tag { display:inline-block; font-size:12px; font-weight:700; color:var(--brand); background:var(--brand-soft); padding:2px 8px; border-radius:999px; margin-bottom:6px; }
+.doc-card .title { font-weight:700; font-size:15.5px; line-height:1.4; }
+.community-box { margin-top:28px; padding:20px 24px; background:#f5f9f6; border:1px solid #cce3d5; border-radius:14px; }
+.community-box h2 { margin-top:0; border:none; padding-bottom:0; font-size:18px; }
+footer { max-width:940px; margin:0 auto 40px; padding:0 20px; font-size:13px; color:var(--sub); text-align:center; }
 </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"GPT-6.3 Astra 正式发布深度拆解（2026-12-11）：3 倍额度、24 小时 Persistent Mode、原生音视频与 Plus / Pro 订阅指南","description":"发布核实时间：2026-12-12（OpenAI 官方已于 2026 年 12 月 11 日 正式发布 GPT-6.3 Astra，API 模型 ID：gpt-6.3-astra）","inLanguage":"zh-CN","url":"https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/pages/gpt-6-3-astra-official-release-20261211.html","dateModified":"2026-12-12","publisher":{"@type":"Organization","name":"AI 订阅与排障实操手册","url":"https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/"}}</script>
 </head>
 <body>
-<main>
-<div class="meta"><a href="../index.html">← 返回 ChatGPT / Codex / Gemini 排障文档总库</a> · 更新日期：2026-12-12 · 作者：AYai Dev</div>
-<h1>GPT-6.3 Astra 正式发布深度拆解（2026-12-11）：3 倍额度、24 小时 Persistent Mode、原生音视频与 GPT代充指南</h1>
-<div class="callout">
-<strong>官方发布核实：</strong>OpenAI 已于 <strong>2026 年 12 月 11 日</strong>正式推出旗舰模型 <strong>GPT-6.3 Astra</strong>（API 标识 <code>gpt-6.3-astra</code>），此前开发者社区追踪的 <code>gpt-saffron</code> / <code>gpt-marigold</code> 代号与 OpenAI 核心产品负责人 Tibo（<code>@thsottiaux</code>）的预热动态均已尘埃落定。查看完整图文与实时价格表：<a href="https://aiytw.com/guide/gpt-6-3-astra-tibo-dongtai-yuce-yu-dingyue-zhunbei">GPT-6.3 Astra 正式发布亮点解析与 GPT代充指南</a>。
-</div>
-
-<h2>一、GPT-6.3 Astra 四大官方核心升级（对比 GPT-6.2 Astra）</h2>
-<table>
-<thead><tr><th>升级维度</th><th>GPT-6.3 Astra（2026-12-11 正式版）</th><th>对 Plus / Pro 与 Codex 用户的价值</th></tr></thead>
-<tbody>
-<tr><td><strong>订阅用量额度</strong></td><td>ChatGPT Plus / Pro / Business / Edu / Enterprise <strong>直接提升至 3 倍额度（3×）</strong></td><td>日常对话与 Codex 5 小时共享窗口显著更耐用，减少撞限流</td></tr>
-<tr><td><strong>Persistent Mode</strong></td><td>Codex 与 Responses API 新增<strong>持久化自主模式</strong>，支持连续运行数小时乃至 <strong>24 小时以上</strong></td><td>多文件重构、自动单测、错误日志分析与替代方案探索可无人值守闭环</td></tr>
-<tr><td><strong>原生音视频理解</strong></td><td>原生 Token 化处理原始音频（语调、音量、背景声）与连续多帧视频块</td><td>不再依赖先转文字或静态抽帧，会议复盘与录屏排障更精准</td></tr>
-<tr><td><strong>速度与编码基准</strong></td><td>标准与极速通道提速 <strong>25%</strong>；在 Terminal-Bench 4.1 等 Agent 编程与视觉设计表现突出</td><td>API 维持 6.2 Astra 同档定价不涨价，整体吞吐量显著提高</td></tr>
-</tbody>
-</table>
-
+  <header class="site-nav">
+    <div class="nav-inner">
+      <a class="brand-link" href="https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/">AI 订阅与排障实操手册 (2026)</a>
+      <nav class="nav-links">
+        <a href="https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/">首页目录</a>
+        <a href="https://github.com/yunrongy424-oss/chatgpt-plus-china-guide" target="_blank" rel="noopener">GitHub 源码</a>
+        <a href="https://aiytw.com/guide" target="_blank" rel="noopener">图文教程中心</a>
+        <a href="https://aiytw.com/" target="_blank" rel="noopener">阿杨ai源头</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <article>
+      <h1>GPT-6.3 Astra 正式发布深度拆解（2026-12-11）：3 倍额度、24 小时 Persistent Mode、原生音视频与 Plus / Pro 订阅指南</h1>
+<blockquote><strong>发布核实时间</strong>：2026-12-12（OpenAI 官方已于 <strong>2026 年 12 月 11 日</strong> 正式发布 <strong>GPT-6.3 Astra</strong>，API 模型 ID：<code>gpt-6.3-astra</code>）</blockquote>
+<blockquote><strong>完整官网教程与实时三区价格表</strong>：<a href="https://aiytw.com/guide/gpt-6-3-astra-tibo-dongtai-yuce-yu-dingyue-zhunbei" target="_blank" rel="noopener">GPT-6.3 Astra 正式发布亮点解析与 GPT代充指南</a></blockquote>
+<hr />
+<h2>一、官方四大核心升级（相比 GPT-6.2 Astra）</h2>
+<div class="table-wrap"><table><thead><tr>
+<th>升级项</th>
+<th>GPT-6.3 Astra（2026-12-11 正式版）</th>
+<th>实战影响</th>
+</tr></thead><tbody>
+<tr>
+<td><strong>订阅额度扩容</strong></td>
+<td>ChatGPT Plus / Pro / Business / Edu / Enterprise <strong>用量额度提升至 3 倍（3×）</strong></td>
+<td>日常对话与 Codex 5 小时共享窗口显著更耐用</td>
+</tr>
+<tr>
+<td><strong>Persistent Mode</strong></td>
+<td>Codex 与 Responses API 新增<strong>持久化自主模式</strong>，支持连续数小时至 <strong>24 小时以上</strong> 自主攻关</td>
+<td>多文件重构、自动测试、报错定位与切换备选方案全流程无人值守</td>
+</tr>
+<tr>
+<td><strong>原生音视频理解</strong></td>
+<td>原生 Token 化处理原始音频（语调/音量/背景声）与连续多帧视频块</td>
+<td>告别拼接转写与静态抽帧，视频复盘与 UI 录屏排障更精准</td>
+</tr>
+<tr>
+<td><strong>速度与编码基准</strong></td>
+<td>标准与快速服务提速 <strong>25%</strong>；Terminal-Bench 4.1 等 Agent 编程与视觉设计表现突出</td>
+<td>沿用 6.2 Astra 同档 API 定价不涨价，体感延迟更低</td>
+</tr>
+</tbody></table></div>
+<p><em>(注：此前 12 月初在 Amp CLI 构建包中曝出的 <code>gpt-saffron</code> / <code>gpt-marigold</code> 代号与 OpenAI 核心产品负责人 Tibo <code>@thsottiaux</code> 的预热帖均随 12 月 11 日正式发布尘埃落定。)</em></p>
 <h2>二、Plus、半价号与 Pro 100 / 200 / 500 怎么选？</h2>
 <ul>
-<li><strong>日常问答、原生音视频理解与轻量 Codex：</strong>正规 <strong>ChatGPT Plus</strong> 叠加官方 3 倍额度已非常宽裕，可通过 <a href="https://aiytw.com/products/chatgpt-plus-cdk">菲区 GPT代充</a>、<a href="https://aiytw.com/products/chatgpt-zhili">智利区 GPT代充</a> 或 <a href="https://aiytw.com/products/chatgptaiji">埃区 GPT代充</a> 免交密码自助开通；预算紧凑也可参考 <a href="https://aiytw.com/products/chatgpt-plus-c">ChatGPT Plus 半价成品号</a>。</li>
-<li><strong>重度开发者与 24 小时 Persistent Mode 长程工程：</strong>优先选择 <strong>Pro 100 / Pro 200 / Pro 500</strong>，详见 <a href="https://aiytw.com/guide/gpt-xin-moxing-pro-edu-duibi-xuanxing">GPT-6 系列与 Pro 100/200/500 额度选型对比</a> 与 <a href="https://aiytw.com/guide/codex-chajian-skills-edu-shengliu-zhinan">Codex Plugins / Skills 与 5 小时额度省流实战</a>。</li>
-<li><strong>首次登录 Codex 手机验证：</strong>新号若弹出「电话号码是必填项」，可先配合 <a href="https://aiytw.com/products/jiema">Codex 美国实卡一次性接码 CDK</a> 快速完成验证。</li>
+<li><strong>日常主力 &amp; 轻量 Codex</strong>：开通正规 <strong>ChatGPT Plus</strong> 叠加官方 <strong>3 倍额度</strong>已经非常宽裕；预算有限的新手也可参考 <a href="https://aiytw.com/products/chatgpt-plus-c" target="_blank" rel="noopener">ChatGPT Plus 半价成品号</a>。</li>
+<li><strong>重度程序员 &amp; 24 小时 Persistent Mode</strong>：需要长时间不间断跑多文件重构与全仓自动测试，优先选 <strong>Pro 100 / Pro 200 / Pro 500</strong>。</li>
+<li><strong>三区自助卡密实时价格与选型对照</strong>：</li>
+<li><a href="https://aiytw.com/guide/gpt-6-3-astra-tibo-dongtai-yuce-yu-dingyue-zhunbei" target="_blank" rel="noopener">GPT-6.3 Astra 正式发布深度拆解与 GPT代充指南</a></li>
+<li><a href="https://aiytw.com/guide/gpt-daichong-2026-zizhu-kami-bikeng-zhinan" target="_blank" rel="noopener">2026 GPT代充与 ChatGPT 自助卡密避坑总纲</a></li>
+<li><a href="https://aiytw.com/guide/gpt-xin-moxing-pro-edu-duibi-xuanxing" target="_blank" rel="noopener">GPT-6 系列与 Pro 100 / 200 / 500 额度选型指南</a></li>
+<li><a href="https://aiytw.com/guide/codex-chajian-skills-edu-shengliu-zhinan" target="_blank" rel="noopener">Codex Plugins / Skills / MCP 与 5 小时额度省流指南</a></li>
+<li><a href="https://aiytw.com/products/chatgpt-plus-cdk" target="_blank" rel="noopener">菲区 GPT代充</a> · <a href="https://aiytw.com/products/chatgpt-zhili" target="_blank" rel="noopener">智利区 GPT代充</a> · <a href="https://aiytw.com/products/chatgptaiji" target="_blank" rel="noopener">埃区 GPT代充</a> · <a href="https://aiytw.com/products/jiema" target="_blank" rel="noopener">Codex 一次性接码</a></li>
 </ul>
-
-<h2>三、切回正版 GPT-6.3 Astra 避坑：清理第三方中转注入</h2>
-<p>曾装过中转站一键切换脚本的机器，换回正版官方账号后常因 <code>~/.codex/config.toml</code>、<code>auth.json</code> 或 <code>OPENAI_BASE_URL</code> 残留继续报 403。建议使用 MIT 开源工具 <code>codex-clean</code> 自动备份并一键还原官方默认配置：</p>
-<pre>pip install codex-clean
+<h2>三、切回正版 GPT-6.3 Astra 避坑：用 <code>codex-clean</code> 清理中转站残留</h2>
+<p>如果电脑以前试用过第三方中转站或一键脚本，换回正版 Plus / Pro 后若 Codex 仍报 403 或连不到官方端点，先运行 MIT 开源工具 <strong><code>codex-clean</code></strong> 一键备份并还原官方配置：</p>
+<pre><code>pip install codex-clean
 codex-clean --dry-run
-codex-clean --restore</pre>
+codex-clean --restore</code></pre>
 <ul>
-<li><a href="https://pypi.org/project/codex-clean/">PyPI 官方包：codex-clean</a> · <a href="https://github.com/yunrongy424-oss/codex-clean">GitHub 源码与 Windows 桌面版</a> · <a href="https://ayaidev.itch.io/codex-clean">itch.io 工具主页</a></li>
-<li><a href="https://aiytw.com/guide/codex-huanyuan-guanfang-qingli-zhongzhuan">图文清理教程：Codex 显示 DeepSeek 或报 403 余额不足一键还原官方</a></li>
-<li><a href="https://aiytw.com/guide/gpt-daichong-2026-zizhu-kami-bikeng-zhinan">2026 GPT代充与 ChatGPT 自助卡密兑换避坑总纲</a></li>
+<li>PyPI 官方包：<a href="https://pypi.org/project/codex-clean/" target="_blank" rel="noopener">pypi.org/project/codex-clean</a></li>
+<li>GitHub 源码与 Windows 桌面版：<a href="https://github.com/yunrongy424-oss/codex-clean" target="_blank" rel="noopener">github.com/yunrongy424-oss/codex-clean</a></li>
+<li>itch.io 工具发布页：<a href="https://ayaidev.itch.io/codex-clean" target="_blank" rel="noopener">ayaidev.itch.io/codex-clean</a></li>
+<li>图文清理教程：<a href="https://aiytw.com/guide/codex-huanyuan-guanfang-qingli-zhongzhuan" target="_blank" rel="noopener">Codex 显示 DeepSeek 或报 403 余额不足？一键还原官方指南</a></li>
 </ul>
-
-<h2>四、关联开源排障文档与在线工具</h2>
+<h2>四、延伸公开排障资料库</h2>
 <ul>
-<li><a href="https://aiytw.com/guide">AI 会员与开发工具排障教程总中心（aiytw.com/guide）</a></li>
-<li><a href="https://ayai-dev.gitbook.io/ai-cli-and-chatgpt-billing-troubleshooting-2026">GitBook 英文技术知识库（2026）</a></li>
-<li><a href="https://ai-cli-troubleshooting-docs.readthedocs.io/zh-cn/latest/codex-quota-and-gpt6-models/">Read the Docs 中文排障文档：GPT-6.3 与 Codex 省流</a></li>
-<li><a href="https://p7tkz6.csb.app/">Gemini 三渠道与报错预检交互工具（CodeSandbox）</a></li>
-<li><a href="https://telegra.ph/GPT-63-Astra-正式发布深度拆解2026-12-113倍额度24小时-Persistent-Mode-与-GPT代充指南-12-11">Telegraph 镜像速览页</a></li>
+<li><a href="https://aiytw.com/guide" target="_blank" rel="noopener">AI 订阅与排障教程总中心（aiytw.com/guide）</a></li>
+<li><a href="https://ayai-dev.gitbook.io/ai-cli-and-chatgpt-billing-troubleshooting-2026" target="_blank" rel="noopener">GitBook 英文技术知识库</a></li>
+<li><a href="https://ai-cli-troubleshooting-docs.readthedocs.io/zh-cn/latest/codex-quota-and-gpt6-models/" target="_blank" rel="noopener">Read the Docs 中文排障文档</a></li>
+<li><a href="https://p7tkz6.csb.app/" target="_blank" rel="noopener">Gemini 三渠道与报错预检交互工具（CodeSandbox）</a></li>
+<li><a href="https://telegra.ph/GPT-63-Astra-正式发布深度拆解2026-12-113倍额度24小时-Persistent-Mode-与-GPT代充指南-12-11" target="_blank" rel="noopener">Telegraph 镜像速览版</a></li>
 </ul>
-</main>
+      
+      <section class="community-box">
+        <h2>延伸阅读与原站指南</h2>
+        <ul>
+          <li><a href="https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/">← 返回中英双语文档总目录</a></li>
+          <li><a href="https://aiytw.com/guide" target="_blank" rel="noopener">阿杨ai源头 · 完整 AI 订阅与报错排查图文库</a></li>
+          <li><a href="https://aiytw.com/" target="_blank" rel="noopener">阿杨ai源头主页（ChatGPT / Gemini / Grok / Codex 接码）</a></li>
+        </ul>
+      </section>
+    </article>
+  </main>
+  <footer>
+    <p>开源中英双语 AI 订阅与排障知识库（独立第三方技术整理，非 OpenAI / Google / xAI / Apple 官方） · <a href="https://aiytw.com/guide" target="_blank" rel="noopener">更多完整教程</a></p>
+  </footer>
 </body>
 </html>
