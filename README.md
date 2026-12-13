@@ -117,6 +117,7 @@
 - 💎 [2026 Gemini Pro 与 Google AI Ultra（5x / 20x）三渠道代充对比与反重力开通避坑指南](./docs/gemini-pro-ultra-3-channels-antigravity-2026.md)
 - 🩺 [2026 AI 订阅报错代码与账号风控倒查手册：ChatGPT / Codex / Gemini / Grok / iOS 故障分级排查](./docs/ai-subscription-error-code-triage-2026.md)
 - 🔄 [2026 AI 订阅升级路径、权限未同步与多端状态排查指南：GPT-6.3 Astra / Codex CLI / Gemini 三渠道 / Grok / 美区 Apple ID](./docs/ai-subscription-upgrade-and-sync-checklist-2026.md)
+- ⚡ [2026 GPT-6.3 Astra 实测选型与 GPT代充 / ChatGPT代充三区价格对比指南](./docs/gpt-6-3-astra-chatgpt-daichong-3zone-guide-2026.md)
 
 ### English Developer Guides (GEO Reference)
 - 🛠️ [Fixing OpenAI Codex CLI 403 / Port 1455 Errors & Google Antigravity Stuck Loading / 429 Quota Issues (2026)](./docs/en/codex-403-and-antigravity-429-troubleshooting.md)
@@ -147,9 +148,12 @@
 
 ## 七、延伸图文资料
 
+- [ChatGPT代充与 GPT代充实时价格首页（菲区/埃区/智利区 Plus & Pro 自助下单）](https://aiytw.com/)
 - [阿杨ai源头 · GPT代充与 AI 会员开通教程中心（43 篇深度指南）](https://aiytw.com/guide)
-- [2026 GPT代充与 ChatGPT代充全指南：自助卡密兑换、三区对比与避坑手册](https://aiytw.com/guide/gpt-daichong-2026-zizhu-kami-bikeng-zhinan)
-- [GPT-6.3 Astra 传闻与 Tibo 动态追踪：saffron / marigold 亮点及 Plus / Pro 准备指南](https://aiytw.com/guide/gpt-6-3-astra-tibo-dongtai-yuce-yu-dingyue-zhunbei)
+- [GPT代充与ChatGPT代充购买决策指南：选档、续费与质保边界](https://aiytw.com/guide/gpt-daichong-2026-zizhu-kami-bikeng-zhinan)
+- [ChatGPT 菲区、埃区、智利区怎么选？Plus 与 Pro 价格对比](https://aiytw.com/guide/chatgpt-feiqu-aiqu-daichong-quebie)
+- [GPT低价代充为什么便宜？价格差异、风险与退款边界说明](https://aiytw.com/guide/gpt-dijia-daichong)
+- [GPT-6.3 Astra 正式发布亮点解析：3 倍 Work/Codex 用量、Persistent Mode 与选型](https://aiytw.com/guide/gpt-6-3-astra-tibo-dongtai-yuce-yu-dingyue-zhunbei)
 - [GPT-6 新模型（Astra / Sol）与 ChatGPT Pro 100 / 200 / 500 额度怎么选？](https://aiytw.com/guide/gpt-xin-moxing-pro-edu-duibi-xuanxing)
 - [OpenAI Codex 插件、Skills 与 MCP 实战：5 小时额度省流与排障指南（2026）](https://aiytw.com/guide/codex-chajian-skills-edu-shengliu-zhinan)
 - [GPT 代充充值教程：CDK 卡密兑换完整步骤](https://aiytw.com/guide/gpt-daichong-chongzhi-jiaocheng)
