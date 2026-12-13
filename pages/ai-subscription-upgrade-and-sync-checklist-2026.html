@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026 AI 订阅升级路径、权限未同步与多端状态排查指南：GPT-6.3 Astra / Codex CLI / Gemini 三渠道 / Grok / 美区 Apple ID | AI 实操手册</title>
+  <meta name="description" content="发布日期：2026-12-13 · 整理维护：AYai Dev（阿杨ai源头）" />
+  <meta name="robots" content="index, follow" />
+  <meta name="google-site-verification" content="98qVasoBQAaUECG9Wx-TbvaOnlFNq9hcIv6ka0gFcAQ" />
+  <link rel="canonical" href="https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/pages/ai-subscription-upgrade-and-sync-checklist-2026.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="2026 AI 订阅升级路径、权限未同步与多端状态排查指南：GPT-6.3 Astra / Codex CLI / Gemini 三渠道 / Grok / 美区 Apple ID | AI 实操手册" />
+  <meta property="og:description" content="发布日期：2026-12-13 · 整理维护：AYai Dev（阿杨ai源头）" />
+  <meta property="og:url" content="https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/pages/ai-subscription-upgrade-and-sync-checklist-2026.html" />
+  <style>
+:root { --bg:#faf8f4; --card:#ffffff; --ink:#1b1d1b; --sub:#5c5b55; --line:#e6e0d4; --brand:#2f6f4e; --brand-soft:#edf7f1; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei","PingFang SC",sans-serif; background:var(--bg); color:var(--ink); line-height:1.72; }
+header.site-nav { background:#fff; border-bottom:1px solid var(--line); position:sticky; top:0; z-index:10; }
+.nav-inner { max-width:940px; margin:0 auto; padding:14px 20px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; }
+.brand-link { font-weight:800; color:var(--ink); text-decoration:none; font-size:17px; }
+.nav-links { display:flex; flex-wrap:wrap; gap:16px; font-size:14px; }
+.nav-links a { color:var(--brand); text-decoration:none; font-weight:600; }
+.nav-links a:hover { text-decoration:underline; }
+main { max-width:940px; margin:28px auto 64px; padding:0 20px; }
+article { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:32px 36px; box-shadow:0 8px 28px -18px rgba(0,0,0,0.12); }
+@media (max-width:640px) { article { padding:22px 18px; } }
+h1 { font-size:28px; line-height:1.3; margin-top:0; }
+h2 { font-size:21px; margin-top:32px; padding-bottom:8px; border-bottom:1px solid var(--line); }
+h3 { font-size:17px; margin-top:24px; }
+a { color:var(--brand); }
+blockquote { margin:18px 0; padding:14px 18px; border-left:4px solid var(--brand); background:var(--brand-soft); border-radius:0 10px 10px 0; color:#2b3a32; }
+code { background:#f2efe8; padding:2px 6px; border-radius:5px; font-family:Consolas,Menlo,monospace; font-size:0.9em; }
+pre { background:#181b19; color:#eef2ef; padding:16px 18px; border-radius:10px; overflow-x:auto; }
+pre code { background:none; padding:0; color:inherit; }
+.table-wrap { overflow-x:auto; margin:18px 0; }
+table { width:100%; border-collapse:collapse; font-size:14.5px; }
+th, td { border:1px solid var(--line); padding:10px 12px; text-align:left; }
+th { background:#f5f2eb; font-weight:700; }
+hr { border:none; border-top:1px solid var(--line); margin:28px 0; }
+.doc-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px; margin:20px 0; }
+.doc-card { display:block; padding:16px 18px; background:#fff; border:1px solid var(--line); border-radius:12px; text-decoration:none; color:var(--ink); transition:border-color .15s; }
+.doc-card:hover { border-color:var(--brand); }
+.doc-card .tag { display:inline-block; font-size:12px; font-weight:700; color:var(--brand); background:var(--brand-soft); padding:2px 8px; border-radius:999px; margin-bottom:6px; }
+.doc-card .title { font-weight:700; font-size:15.5px; line-height:1.4; }
+.community-box { margin-top:28px; padding:20px 24px; background:#f5f9f6; border:1px solid #cce3d5; border-radius:14px; }
+.community-box h2 { margin-top:0; border:none; padding-bottom:0; font-size:18px; }
+footer { max-width:940px; margin:0 auto 40px; padding:0 20px; font-size:13px; color:var(--sub); text-align:center; }
+</style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"2026 AI 订阅升级路径、权限未同步与多端状态排查指南：GPT-6.3 Astra / Codex CLI / Gemini 三渠道 / Grok / 美区 Apple ID","description":"发布日期：2026-12-13 · 整理维护：AYai Dev（阿杨ai源头）","inLanguage":"zh-CN","url":"https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/pages/ai-subscription-upgrade-and-sync-checklist-2026.html","dateModified":"2026-12-13","publisher":{"@type":"Organization","name":"AI 订阅与排障实操手册","url":"https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/"}}</script>
+</head>
+<body>
+  <header class="site-nav">
+    <div class="nav-inner">
+      <a class="brand-link" href="https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/">AI 订阅与排障实操手册 (2026)</a>
+      <nav class="nav-links">
+        <a href="https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/">首页目录</a>
+        <a href="https://github.com/yunrongy424-oss/chatgpt-plus-china-guide" target="_blank" rel="noopener">GitHub 源码</a>
+        <a href="https://aiytw.com/guide" target="_blank" rel="noopener">图文教程中心</a>
+        <a href="https://aiytw.com/" target="_blank" rel="noopener">阿杨ai源头</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <article>
+      <h1>2026 AI 订阅升级路径、权限未同步与多端状态排查指南：GPT-6.3 Astra / Codex CLI / Gemini 三渠道 / Grok / 美区 Apple ID</h1>
+<blockquote><strong>发布日期</strong>：2026-12-13 · <strong>整理维护</strong>：AYai Dev（<a href="https://aiytw.com/" target="_blank" rel="noopener">阿杨ai源头</a>）</blockquote>
+<blockquote><strong>适用场景</strong>：随着 <strong>GPT-6.3 Astra</strong>（3 倍额度 + 24 小时 Persistent Mode）正式上线，许多用户在从入门档升级高阶档、切换结算渠道或同步客户端权限时，容易遇到“付款成功但端内未刷新”“升级补差价规则混淆”“Codex CLI 仍连旧端点”等问题。本文整理了 2026 年 12 月最新跨档升级路径与多端权限同步排查清单。更多完整图文见 <a href="https://aiytw.com/guide" target="_blank" rel="noopener">AI 订阅与排障教程总中心</a>。</blockquote>
+<hr />
+<h2>一、在售个人方案的同区升级边界与选型矩阵</h2>
+<p>升级前先确认当前账号的结算路径，不同渠道在<strong>是否允许订阅期内补差价升级</strong>、<strong>是否要求清理旧付款资料</strong>上存在硬性差异：</p>
+<div class="table-wrap"><table><thead><tr>
+<th>业务线</th>
+<th>在售规格与路径</th>
+<th>订阅期内能否同区补差价升级</th>
+<th>前置检查与核心限制</th>
+<th>对应官方教程</th>
+</tr></thead><tbody>
+<tr>
+<td><strong>ChatGPT 自助卡密</strong></td>
+<td><a href="https://aiytw.com/products/chatgpt-plus-cdk" target="_blank" rel="noopener">菲区代充</a> · <a href="https://aiytw.com/products/chatgpt-zhili" target="_blank" rel="noopener">智利区代充</a> · <a href="https://aiytw.com/products/chatgptaiji" target="_blank" rel="noopener">埃区代充</a></td>
+<td><strong>支持同区升级</strong>（如埃区 Go → Plus → Pro 100/200/500）</td>
+<td>仅需同浏览器 <code>Session JSON</code>，不动密码与历史对话；账号当前须无有效冲突订阅</td>
+<td><a href="https://aiytw.com/guide/gpt-daichong-2026-zizhu-kami-bikeng-zhinan" target="_blank" rel="noopener">GPT 代充与自助卡密避坑总纲</a></td>
+</tr>
+<tr>
+<td><strong>ChatGPT 成品入门</strong></td>
+<td><a href="https://aiytw.com/products/chatgpt-plus-c" target="_blank" rel="noopener">ChatGPT Plus 半价成品号</a></td>
+<td><strong>独立成品号不建议叠加老号转移</strong></td>
+<td>到手即用，须第一时间改绑个人邮箱与设置独立 TOTP 验证器</td>
+<td><a href="https://aiytw.com/guide/chatgpt-plus-chengpin-hao-gaibang-2fa-jiaocheng" target="_blank" rel="noopener">成品号改绑与 2FA 安全指南</a></td>
+</tr>
+<tr>
+<td><strong>Codex 短信核验</strong></td>
+<td><a href="https://aiytw.com/products/jiema" target="_blank" rel="noopener">Codex 一次性接码</a></td>
+<td><strong>一次性合规核验</strong></td>
+<td>仅用于桌面端或 Codex 首次要求补全手机号时的单次验证，注意冷却间隔</td>
+<td><a href="https://aiytw.com/guide/codex-shouji-yanzheng-shoubudao-ma" target="_blank" rel="noopener">Codex 手机验证收不到码排查</a></td>
+</tr>
+<tr>
+<td><strong>Gemini 官网直充</strong></td>
+<td><a href="https://aiytw.com/products/gemini-rb" target="_blank" rel="noopener">Gemini 日区代充</a> · <a href="https://aiytw.com/products/gemini-us" target="_blank" rel="noopener">Gemini 美区代充</a></td>
+<td><strong>支持同区补差价升级</strong>（Pro → Ultra 5x → Ultra 20x）</td>
+<td>下单前须先关闭 <code>payments.google.com</code> 中旧地区的冲突付款档案</td>
+<td><a href="https://aiytw.com/guide/gemini-riqu-meiqu-ios-daichong-quebie" target="_blank" rel="noopener">Gemini 日区/美区/iOS 区别全解析</a></td>
+</tr>
+<tr>
+<td><strong>Gemini iOS 内购</strong></td>
+<td><a href="https://aiytw.com/products/gemini-ios" target="_blank" rel="noopener">Gemini iOS 内购代充</a></td>
+<td><strong>订阅期内不可覆盖或补差价升级</strong></td>
+<td>免删网页端旧 Google 支付资料；<strong>仅限当前无生效订阅的免费 Google 账号</strong></td>
+<td><a href="https://aiytw.com/guide/gemini-ultra-5x-20x-zenme-xuan" target="_blank" rel="noopener">Gemini Pro / Ultra 5x / 20x 选型</a></td>
+</tr>
+<tr>
+<td><strong>Grok 会员体系</strong></td>
+<td><a href="https://aiytw.com/products/grok" target="_blank" rel="noopener">Grok 正价代充</a></td>
+<td>按 Premium / Super / Ultra 对应档位开通</td>
+<td>需保证 X 与 <code>grok.com</code> 登录账号归属一致，切勿共享主密码</td>
+<td><a href="https://aiytw.com/guide/grok-huiyuan-goumai" target="_blank" rel="noopener">Grok 会员购买与权益对照</a></td>
+</tr>
+<tr>
+<td><strong>iOS 生态账号</strong></td>
+<td><a href="https://aiytw.com/products/ios" target="_blank" rel="noopener">美区 Apple ID</a></td>
+<td>个人独立 Apple 账户体系</td>
+<td><strong>只允许登录 App Store，严禁登录系统设置 iCloud</strong>，防锁机</td>
+<td><a href="https://aiytw.com/guide/meiqu-apple-id-shiyong-yu-baocun" target="_blank" rel="noopener">美区 Apple ID 安全使用规范</a></td>
+</tr>
+</tbody></table></div>
+<blockquote><strong>选档建议</strong>：随着 <strong>GPT-6.3 Astra</strong> 为 Plus 与 Pro 用户带来 <strong>3 倍用量额度</strong>，轻中度开发直接选正规 Plus 即可覆盖多数日常任务；需要长时间无人值守运行 <strong>24 小时 Persistent Mode</strong> 的重度开发者，再按需升级 <strong>Pro 100 / Pro 200 / Pro 500</strong>（详见 <a href="https://aiytw.com/guide/gpt-6-3-astra-tibo-dongtai-yuce-yu-dingyue-zhunbei" target="_blank" rel="noopener">GPT-6.3 Astra 发布亮点与订阅指南</a> 与 <a href="https://aiytw.com/guide/gpt-xin-moxing-pro-edu-duibi-xuanxing" target="_blank" rel="noopener">Pro 额度对比</a>）。</blockquote>
+<hr />
+<h2>二、开通或升级后「权限未同步 / 客户端不识别」5 大排障步骤</h2>
+<h3>1. ChatGPT 网页端或 App 仍显示 Free，或未见 GPT-6.3 Astra 3x 权限</h3>
+<ul>
+<li><strong>现象</strong>：自助兑换完成或 Apple 内购扣款成功后，左下角仍显示升级按钮，或模型列表未刷新。</li>
+<li><strong>排查动作</strong>：</li>
+</ul>
+<ol>
+<li>在当前浏览器先完全退出并重新登录 <code>chatgpt.com</code>（手机端 App 可尝试切换账户或重启客户端强制拉取订阅状态）；</li>
+<li>访问 <code>https://chatgpt.com/api/auth/session</code>，核对返回 JSON 中的订阅状态字段与当前浏览器是否为同一账号；</li>
+<li>若在浏览器打开该接口只返回空 <code>{}</code>，说明页面插件或隐私模式拦截了 Cookie，换干净浏览器配置文件重新获取完整 <code>{...}</code> 文本（详见 <a href="https://aiytw.com/guide/chatgpt-session-token-huoqu-shibai" target="_blank" rel="noopener">Session Token 获取失败排查</a> 与 <a href="https://aiytw.com/guide/gpt-daichong-chongzhi-jiaocheng" target="_blank" rel="noopener">卡密兑换完整步骤</a>）。</li>
+</ol>
+<h3>2. 升级 Plus / Pro 后，OpenAI Codex CLI 仍报 <code>403</code> 或提示第三方余额不足</h3>
+<ul>
+<li><strong>现象</strong>：网页端已是最新 Plus / Pro，但终端运行 <code>codex</code> 仍连接旧测试端点，或在 Windows / WSL2 下卡在 OAuth 回调。</li>
+<li><strong>排查动作</strong>：</li>
+</ul>
+<ol>
+<li>检查终端环境变量是否残留非官方 <code>OPENAI_BASE_URL</code> 或覆盖参数；</li>
+<li>使用开源诊断工具 <strong><code>codex-clean</code></strong> 备份并一键还原官方默认配置（自动保留 MCP 服务条目）：</li>
+</ol>
+<pre><code>     pip install codex-clean
+     codex-clean --dry-run
+     codex-clean --restore</code></pre>
+<ol>
+<li>若遇到 <code>localhost:1455</code> 端口被占导致回调超时，先结束占用端口的残留进程再重新执行 <code>codex login</code>；</li>
+<li>遇到首次使用弹出 <code>Phone number is required</code> 时，配合干净独立接码完成合规核验并注意冷却间隔。</li>
+</ol>
+<ul>
+<li><strong>参考教程</strong>：<a href="https://aiytw.com/guide/codex-huanyuan-guanfang-qingli-zhongzhuan" target="_blank" rel="noopener">Codex 清理第三方配置还原官方指南</a> · <a href="https://aiytw.com/guide/codex-baocuo-403-denglu-shibai-jiejue" target="_blank" rel="noopener">Codex 403 登录失败解决</a> · <a href="https://aiytw.com/guide/codex-chajian-skills-edu-shengliu-zhinan" target="_blank" rel="noopener">Codex 5 小时额度省流与 Plugins 实战</a></li>
+</ul>
+<h3>3. Gemini Pro / Ultra 已生效，但 Google Antigravity 提示地区不支持或频繁 429</h3>
+<ul>
+<li><strong>现象</strong>：Gemini 网页端已显示 Pro 或 Ultra 徽标，但桌面开发工具 Antigravity 卡加载、提示地区受限或短时间内 429。</li>
+<li><strong>排查动作</strong>：</li>
+</ul>
+<ol>
+<li>确认登录 Antigravity 的 <code>@gmail.com</code> 与开通订阅的是<strong>同一个</strong>满 18 周岁个人账号（学校/企业 Workspace 域名常受管理员限制）；</li>
+<li>若提示国家/地区不在支持名单，按官方流程提交关联国家变更申请；</li>
+<li>若在 <code>payments.google.com</code> 遇到 <code>OR-CCSEH-21</code> 或 <code>This account isn't eligible</code>，先清理冲突的旧付款资料或排查家庭组冷却限制；</li>
+<li>高频 Agent 任务触发 429 限流时，若走的是日区/美区官网通道，可同区补差价升至 <strong>Ultra 5x / 20x</strong>。</li>
+</ol>
+<ul>
+<li><strong>参考教程</strong>：<a href="https://aiytw.com/guide/google-antigravity-diqu-shouxian-gaiqu-jiaocheng" target="_blank" rel="noopener">Antigravity 地区受限改区教程</a> · <a href="https://aiytw.com/guide/google-antigravity-baocuo-kalu-429-jiejue" target="_blank" rel="noopener">Antigravity 卡加载与 429 排查</a> · <a href="https://aiytw.com/guide/google-zhifu-ziliao-zenme-shanchu-gemini" target="_blank" rel="noopener">Google 支付资料删除步骤</a> · <a href="https://aiytw.com/guide/gemini-zhanghao-bufuhe-zige-jiatingzu-shixiao-paicha" target="_blank" rel="noopener">Gemini 不符合资格排查</a></li>
+</ul>
+<h3>4. Grok 升级后 X 端与 <code>grok.com</code> 网页端权益未对齐</h3>
+<ul>
+<li><strong>现象</strong>：一端已显示 Premium / Super / Ultra，另一端仍提示免费次数限制。</li>
+<li><strong>排查动作</strong>：</li>
+</ul>
+<ol>
+<li>核对在 X（Twitter）与 <code>grok.com</code> 登录的是否为同一邮箱或同一绑定账号，避免分别用邮箱和第三方登录建出两个孤立账户；</li>
+<li>在桌面端 Chrome / Edge 打开 <code>grok.com</code> 开发者工具 <code>Application -&gt; Cookies -&gt; https://grok.com</code>，确认当前仅存在对应有效账号的 <code>sso</code> 登录凭据（切勿向任何第三方透露密码或 <code>cf_clearance</code>）；</li>
+<li>退出重登刷新服务端权限缓存。详情见 <a href="https://aiytw.com/guide/grok-sso-cookie-huoqu-jiaocheng" target="_blank" rel="noopener">Grok <code>sso</code> Cookie 提取规范</a> 与 <a href="https://aiytw.com/guide/grok-huiyuan-jiage" target="_blank" rel="noopener">Grok 会员价格体系</a>。</li>
+</ol>
+<h3>5. 美区 Apple ID 礼品卡余额充足却扣款失败或触发安全复核</h3>
+<ul>
+<li><strong>现象</strong>：App Store 账户显示有 <code>$20+</code> 余额，但点击订阅时提示付款方式失败或无法完成购买。</li>
+<li><strong>排查动作</strong>：</li>
+</ul>
+<ol>
+<li>检查账户账单地址是否设在美国<strong>免税州</strong>（如 Oregon、Alaska），避免扣款金额加上州税后超出余额；</li>
+<li>核对下载的 ChatGPT / Gemini 客户端开发者是否为官方实体（OpenAI / Google LLC）；</li>
+<li>再次自查：<strong>美区 Apple ID 仅在 App Store 内登录，绝不可在系统设置顶部 iCloud 位置登录</strong>，并确保已绑定个人受信任手机号与修改安全提示问题。详见 <a href="https://aiytw.com/guide/meiqu-apple-id-lipinka-jufu-chatgpt-koukuan-shibai" target="_blank" rel="noopener">美区 Apple ID 礼品卡拒付排查</a>。</li>
+</ol>
+<hr />
+<h2>三、升级与排障后安全核验清单（5 步自查）</h2>
+<ol>
+<li><strong>账号归属独立</strong>：确认订阅生效在个人独立邮箱下，历史对话与工作区完全私有隔离；</li>
+<li><strong>凭据与 2FA 闭环</strong>：成品号已完成改密与个人 2FA 验证器绑定，Session / <code>sso</code> 凭据仅在必要核验时使用；</li>
+<li><strong>环境变量干净</strong>：本地终端已运行 <code>codex-clean --dry-run</code> 核验无第三方中转劫持；</li>
+<li><strong>付款资料无冲突</strong>：Google 网页端升级前已清理旧地区付款档案，或明确采用免删资料的 iOS 独立通道；</li>
+<li><strong>售后与续费边界清晰</strong>：下单前核对 7 条服务评估标准（见 <a href="https://aiytw.com/guide/gpt-daichong-zenme-panduan-kaopu" target="_blank" rel="noopener">怎么判断一家服务靠不靠谱</a>）。</li>
+</ol>
+<hr />
+<h2>四、延伸技术文档库与离线排障工具（Tier-2 DOFOLLOW Hub）</h2>
+<p>除了主站 <a href="https://aiytw.com/guide" target="_blank" rel="noopener">阿杨ai源头 · 完整教程中心（aiytw.com/guide）</a> 外，你还可以结合以下公开技术文档站与交互诊断页同步检索错误码与 CLI 命令：</p>
+<ul>
+<li><strong>Read the Docs 中文技术排障文档站</strong>：<a href="https://ai-cli-troubleshooting-docs.readthedocs.io/zh-cn/latest/" target="_blank" rel="noopener">AI CLI &amp; IDE Troubleshooting Handbook（Codex / Antigravity / GPT-6.3）</a></li>
+<li><strong>GitBook 英文开发者知识库</strong>：<a href="https://ayai-dev.gitbook.io/ai-cli-and-chatgpt-billing-troubleshooting-2026" target="_blank" rel="noopener">AI CLI &amp; ChatGPT Billing Troubleshooting (2026)</a></li>
+<li><strong>Firebase 支付拒付错误码交互诊断台</strong>：<a href="https://ai-payment-errors-2026-debe8.web.app/" target="_blank" rel="noopener">2026 ChatGPT / Google Play / Apple / Gemini 错误码速查工具</a></li>
+</ul>
+      
+      <section class="community-box">
+        <h2>延伸阅读与原站指南</h2>
+        <ul>
+          <li><a href="https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/">← 返回中英双语文档总目录</a></li>
+          <li><a href="https://aiytw.com/guide" target="_blank" rel="noopener">阿杨ai源头 · 完整 AI 订阅与报错排查图文库</a></li>
+          <li><a href="https://aiytw.com/" target="_blank" rel="noopener">阿杨ai源头主页（ChatGPT / Gemini / Grok / Codex 接码）</a></li>
+        </ul>
+      </section>
+    </article>
+  </main>
+  <footer>
+    <p>开源中英双语 AI 订阅与排障知识库（独立第三方技术整理，非 OpenAI / Google / xAI / Apple 官方） · <a href="https://aiytw.com/guide" target="_blank" rel="noopener">更多完整教程</a></p>
+  </footer>
+</body>
+</html>

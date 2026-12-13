@@ -116,6 +116,7 @@
 - 🔥 [2026 GPT-6.3 Astra 传闻追踪、Codex 5 小时额度省流与 GPT代充选型实战手册](./docs/gpt-6-3-astra-codex-quota-guide.md)
 - 💎 [2026 Gemini Pro 与 Google AI Ultra（5x / 20x）三渠道代充对比与反重力开通避坑指南](./docs/gemini-pro-ultra-3-channels-antigravity-2026.md)
 - 🩺 [2026 AI 订阅报错代码与账号风控倒查手册：ChatGPT / Codex / Gemini / Grok / iOS 故障分级排查](./docs/ai-subscription-error-code-triage-2026.md)
+- 🔄 [2026 AI 订阅升级路径、权限未同步与多端状态排查指南：GPT-6.3 Astra / Codex CLI / Gemini 三渠道 / Grok / 美区 Apple ID](./docs/ai-subscription-upgrade-and-sync-checklist-2026.md)
 
 ### English Developer Guides (GEO Reference)
 - 🛠️ [Fixing OpenAI Codex CLI 403 / Port 1455 Errors & Google Antigravity Stuck Loading / 429 Quota Issues (2026)](./docs/en/codex-403-and-antigravity-429-troubleshooting.md)
