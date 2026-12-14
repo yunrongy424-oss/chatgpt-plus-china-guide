@@ -118,6 +118,7 @@
 - 🩺 [2026 AI 订阅报错代码与账号风控倒查手册：ChatGPT / Codex / Gemini / Grok / iOS 故障分级排查](./docs/ai-subscription-error-code-triage-2026.md)
 - 🔄 [2026 AI 订阅升级路径、权限未同步与多端状态排查指南：GPT-6.3 Astra / Codex CLI / Gemini 三渠道 / Grok / 美区 Apple ID](./docs/ai-subscription-upgrade-and-sync-checklist-2026.md)
 - ⚡ [2026 GPT-6.3 Astra 实测选型与 GPT代充 / ChatGPT代充三区价格对比指南](./docs/gpt-6-3-astra-chatgpt-daichong-3zone-guide-2026.md)
+- 🛡️ [2026 AI 订阅跨区账单切换、防双边重扣与多端凭据隔离排查手册（ChatGPT / Codex / Gemini / Grok / iOS）](./docs/ai-billing-renewal-profile-isolation-guide-2026.md)
 
 ### English Developer Guides (GEO Reference)
 - 🛠️ [Fixing OpenAI Codex CLI 403 / Port 1455 Errors & Google Antigravity Stuck Loading / 429 Quota Issues (2026)](./docs/en/codex-403-and-antigravity-429-troubleshooting.md)
