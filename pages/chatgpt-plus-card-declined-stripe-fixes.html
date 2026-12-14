@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ChatGPT Plus 付款提示 Your card was declined 怎么办？6 类 Stripe 拒付原因与国内替代方案（2026） | AI 实操手册</title>
-  <meta name="description" content="整理 ChatGPT 网页版 Stripe 结账常见报错（Your card has been declined、Your card does not support this type of purchase、We are unable to authenticate your payment method" />
+  <title>ChatGPT Plus 付款提示 Payment was not approved / Your card was declined 怎么办？6 类 Stripe 拒付原因与国内替代方案（2026-12 更新） | AI 实操手册</title>
+  <meta name="description" content="整理 ChatGPT 网页版 Stripe 结账常见报错（Payment was not approved、Your card has been declined、Your card does not support this type of purchase、We are unable to authent" />
   <meta name="robots" content="index, follow" />
   <meta name="google-site-verification" content="98qVasoBQAaUECG9Wx-TbvaOnlFNq9hcIv6ka0gFcAQ" />
   <link rel="canonical" href="https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/pages/chatgpt-plus-card-declined-stripe-fixes.html" />
   <meta property="og:type" content="article" />
-  <meta property="og:title" content="ChatGPT Plus 付款提示 Your card was declined 怎么办？6 类 Stripe 拒付原因与国内替代方案（2026） | AI 实操手册" />
-  <meta property="og:description" content="整理 ChatGPT 网页版 Stripe 结账常见报错（Your card has been declined、Your card does not support this type of purchase、We are unable to authenticate your payment method" />
+  <meta property="og:title" content="ChatGPT Plus 付款提示 Payment was not approved / Your card was declined 怎么办？6 类 Stripe 拒付原因与国内替代方案（2026-12 更新） | AI 实操手册" />
+  <meta property="og:description" content="整理 ChatGPT 网页版 Stripe 结账常见报错（Payment was not approved、Your card has been declined、Your card does not support this type of purchase、We are unable to authent" />
   <meta property="og:url" content="https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/pages/chatgpt-plus-card-declined-stripe-fixes.html" />
   <style>
 :root { --bg:#faf8f4; --card:#ffffff; --ink:#1b1d1b; --sub:#5c5b55; --line:#e6e0d4; --brand:#2f6f4e; --brand-soft:#edf7f1; }
@@ -47,7 +47,7 @@ hr { border:none; border-top:1px solid var(--line); margin:28px 0; }
 .community-box h2 { margin-top:0; border:none; padding-bottom:0; font-size:18px; }
 footer { max-width:940px; margin:0 auto 40px; padding:0 20px; font-size:13px; color:var(--sub); text-align:center; }
 </style>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"ChatGPT Plus 付款提示 Your card was declined 怎么办？6 类 Stripe 拒付原因与国内替代方案（2026）","description":"整理 ChatGPT 网页版 Stripe 结账常见报错（Your card has been declined、Your card does not support this type of purchase、We are unable to authenticate your payment method","inLanguage":"zh-CN","url":"https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/pages/chatgpt-plus-card-declined-stripe-fixes.html","dateModified":"2026-12-14","publisher":{"@type":"Organization","name":"AI 订阅与排障实操手册","url":"https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"ChatGPT Plus 付款提示 Payment was not approved / Your card was declined 怎么办？6 类 Stripe 拒付原因与国内替代方案（2026-12 更新）","description":"整理 ChatGPT 网页版 Stripe 结账常见报错（Payment was not approved、Your card has been declined、Your card does not support this type of purchase、We are unable to authent","inLanguage":"zh-CN","url":"https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/pages/chatgpt-plus-card-declined-stripe-fixes.html","dateModified":"2026-12-14","publisher":{"@type":"Organization","name":"AI 订阅与排障实操手册","url":"https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/"}}</script>
 </head>
 <body>
   <header class="site-nav">
@@ -63,8 +63,8 @@ footer { max-width:940px; margin:0 auto 40px; padding:0 20px; font-size:13px; co
   </header>
   <main>
     <article>
-      <h1>ChatGPT Plus 付款提示 Your card was declined 怎么办？6 类 Stripe 拒付原因与国内替代方案（2026）</h1>
-<blockquote>整理 ChatGPT 网页版 Stripe 结账常见报错（<code>Your card has been declined</code>、<code>Your card does not support this type of purchase</code>、<code>We are unable to authenticate your payment method</code>）的排查清单与止损步骤。</blockquote>
+      <h1>ChatGPT Plus 付款提示 Payment was not approved / Your card was declined 怎么办？6 类 Stripe 拒付原因与国内替代方案（2026-12 更新）</h1>
+<blockquote>整理 ChatGPT 网页版 Stripe 结账常见报错（<code>Payment was not approved</code>、<code>Your card has been declined</code>、<code>Your card does not support this type of purchase</code>、<code>We are unable to authenticate your payment method</code>）的排查清单与止损步骤，适配 2026 年 12 月 GPT-6.3 Astra 订阅需求。</blockquote>
 <hr />
 <h2>一、报错文案与根因速查表</h2>
 <div class="table-wrap"><table><thead><tr>
@@ -72,6 +72,11 @@ footer { max-width:940px; margin:0 auto 40px; padding:0 20px; font-size:13px; co
 <th>常见原因</th>
 <th>推荐处理方式</th>
 </tr></thead><tbody>
+<tr>
+<td><code>Payment was not approved</code></td>
+<td>网页结账端发卡行地区风控拦截，国内双币 Visa / 万事达直连高概率触发</td>
+<td>切勿连续点重试触发账号冷却；对照评估三区自助卡密直充或合规海外账单方式</td>
+</tr>
 <tr>
 <td><code>Your card has been declined</code></td>
 <td>发卡行拦截境外订阅、余额未覆盖税费/预授权，或预付卡卡段（BIN）被风控</td>
@@ -101,11 +106,11 @@ footer { max-width:940px; margin:0 auto 40px; padding:0 20px; font-size:13px; co
 <li><strong>检查原号保留 vs 新号低成本</strong>：</li>
 </ol>
 <ul>
-<li>已有常用 ChatGPT 账号且想保留全部聊天记录：选择不需要交出账号密码的低价区 CDK 自助兑换（菲区 / 埃区 / 智利区），详见 <a href="https://aiytw.com/guide/gpt-daichong-chongzhi-jiaocheng" target="_blank" rel="noopener">GPT 代充充值教程</a> 或 <a href="https://aiytw.com/products/chatgpt-plus-cdk" target="_blank" rel="noopener">ChatGPT 菲区代充</a>。</li>
-<li>无海外卡且预算偏紧的学生党：可查看 <a href="https://aiytw.com/guide/chatgpt-plus-meiqu-banjia-10-meiyuan-gonglue" target="_blank" rel="noopener">ChatGPT Plus 美区半价 10 美元攻略</a> 与 <a href="https://aiytw.com/products/chatgpt-plus-c" target="_blank" rel="noopener">半价成品 Plus 页面</a>。</li>
+<li>已有常用 ChatGPT 账号且想保留全部聊天记录：可在 <a href="https://aiytw.com/" target="_blank" rel="noopener">阿杨ai源头 GPT代充首页</a> 核对菲区、埃区、智利区自助卡密实时价格（免交密码、约 30 秒直充个人账号），详见 <a href="https://aiytw.com/guide/gpt-daichong-chongzhi-jiaocheng" target="_blank" rel="noopener">GPT 代充充值教程</a>、<a href="https://aiytw.com/guide/chatgpt-feiqu-aiqu-daichong-quebie" target="_blank" rel="noopener">三区价格区别对比</a> 与 <a href="https://aiytw.com/products/chatgpt-plus-cdk" target="_blank" rel="noopener">ChatGPT 菲区代充</a>。</li>
+<li>重度跑 Codex 编程或预算有限的新手：先看 <a href="https://aiytw.com/guide/chatgpt-plus-vs-pro" target="_blank" rel="noopener">ChatGPT Plus 与 Pro 怎么选</a>、<a href="https://aiytw.com/guide/gpt-daichong-zenme-xuan" target="_blank" rel="noopener">自订/代充/成品号方案对比</a> 与 <a href="https://aiytw.com/products/chatgpt-plus-c" target="_blank" rel="noopener">半价成品 Plus 页面</a>，下单前核清 <a href="https://aiytw.com/refund" target="_blank" rel="noopener">售后与退款规则</a> 及 <a href="https://aiytw.com/privacy" target="_blank" rel="noopener">隐私政策</a>。</li>
 </ul>
 <ol>
-<li><strong>完整 6 类原因与 FAQ</strong>：阅读原文 <a href="https://aiytw.com/guide/chatgpt-plus-yinhangka-beiju-zenme-ban" target="_blank" rel="noopener">ChatGPT Plus 付款提示银行卡被拒（Your card was declined）完整解决指南</a>。</li>
+<li><strong>完整图文 + 视频实录</strong>：阅读原文 <a href="https://aiytw.com/guide/chatgpt-plus-yinhangka-beiju-zenme-ban" target="_blank" rel="noopener">ChatGPT Plus 付款未批准与银行卡被拒完整解决指南</a>，或观看 <a href="https://www.bilibili.com/video/BV1fWUFziEP7/" target="_blank" rel="noopener">B站实录视频：Payment was not approved 付款被拒解法（BV1fWUFziEP7）</a>。</li>
 </ol>
       
       <section class="community-box">
