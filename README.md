@@ -197,5 +197,6 @@
 - [GPT-6.3 Astra時代のChatGPT Plus決済エラー(Payment was not approved)と電話番号認証スキップ（Zenn.dev #3）](https://zenn.dev/ayai_dev/articles/631c5fea86e98d)
 - [Fixing ChatGPT Plus "Payment was not approved" & Desktop Phone Verification in the GPT-6.3 Astra Era (Google Blogger #3)](https://ai-dev-notes-2026.blogspot.com/2026/12/fixing-chatgpt-plus-payment-was-not.html)
 - [Fixing ChatGPT "Payment was not approved" & Desktop Phone Verification After Top-Up (GitBook #4)](https://ayai-dev.gitbook.io/ai-cli-and-chatgpt-billing-troubleshooting-2026/chatgpt-payment-not-approved-and-phone-verification-skip-2026)
+- [Fixing ChatGPT Plus "Payment was not approved" & Desktop Phone Verification After Top-Up (Velog #3 · `@ayaidev`)](https://velog.io/@ayaidev/Fixing-ChatGPT-Plus-Payment-was-not-approved-Desktop-Phone-Verification-After-Top-Up-GPT-6.3-Astra)
 
 > 如果本指南帮你避开了支付或报错坑，欢迎点一个 Star 收藏备用；遇到新的报错场景也欢迎提 Issue 补充。
