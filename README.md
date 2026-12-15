@@ -192,5 +192,10 @@
 - [2026 OpenAI Codex CLI & Google Antigravity 日文排障实录（Qiita）](https://qiita.com/ayai_dev/items/00f9fc585b18a872aa93)
 - [2026 Codex Pro 100/200/500 与 Gemini 支付资料清理笔记（Write.as）](https://write.as/c2caqsn752g9e.md)
 - [2026 Gemini 三渠道、Google 支付资料清理与 Codex Pro 选型简报（Telegraph）](https://telegra.ph/2026-AI-%E5%BC%80%E5%8F%91%E8%80%85%E8%AE%A2%E9%98%85%E6%8E%92%E9%9A%9C%E7%AC%94%E8%AE%B0Gemini-%E4%B8%89%E6%B8%A0%E9%81%93Google-%E6%94%AF%E4%BB%98%E8%B5%84%E6%96%99%E6%B8%85%E7%90%86%E4%B8%8E-Codex-Pro-%E9%80%89%E5%9E%8B-12-06)
+- [ChatGPT 付款被拒（Payment was not approved）与桌面端先充跳过手机验证实操清单（Telegraph · 2026-12-15）](https://telegra.ph/ChatGPT-付款被拒Payment-was-not-approved与桌面端先充跳过手机验证实操清单GPT-63-Astra-版-12-15)
+- [GPT-6.3 Astra 時代の ChatGPT Plus 決済拒否（Payment was not approved）対策とデスクトップ版電話番号認証スキップ実測（Qiita #3）](https://qiita.com/ayai_dev/items/eca39a9557af07e3b6cf)
+- [GPT-6.3 Astra時代のChatGPT Plus決済エラー(Payment was not approved)と電話番号認証スキップ（Zenn.dev #3）](https://zenn.dev/ayai_dev/articles/631c5fea86e98d)
+- [Fixing ChatGPT Plus "Payment was not approved" & Desktop Phone Verification in the GPT-6.3 Astra Era (Google Blogger #3)](https://ai-dev-notes-2026.blogspot.com/2026/12/fixing-chatgpt-plus-payment-was-not.html)
+- [Fixing ChatGPT "Payment was not approved" & Desktop Phone Verification After Top-Up (GitBook #4)](https://ayai-dev.gitbook.io/ai-cli-and-chatgpt-billing-troubleshooting-2026/chatgpt-payment-not-approved-and-phone-verification-skip-2026)
 
 > 如果本指南帮你避开了支付或报错坑，欢迎点一个 Star 收藏备用；遇到新的报错场景也欢迎提 Issue 补充。
