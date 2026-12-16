@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AYai Codex 急救箱 v0.2.0（免费开源）：网页能用但 Codex 桌面端一直重连、身份验证不可用一键排查 | AI 实操手册</title>
+  <meta name="description" content="独立开源 Windows x64 本地桌面排查工具（MIT License，公开内测版，非 OpenAI / Microsoft 官方工具）：把 Codex 安装位置、本地 app-server 服务、配置文件、本机代理端口、模型额度与官方平台容量分开判断，智能匹配端口并先预览修复方案，确认后才执行且支持一键" />
+  <meta name="robots" content="index, follow" />
+  <meta name="google-site-verification" content="98qVasoBQAaUECG9Wx-TbvaOnlFNq9hcIv6ka0gFcAQ" />
+  <link rel="canonical" href="https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/pages/ayai-codex-rescue-v020-guide.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="AYai Codex 急救箱 v0.2.0（免费开源）：网页能用但 Codex 桌面端一直重连、身份验证不可用一键排查 | AI 实操手册" />
+  <meta property="og:description" content="独立开源 Windows x64 本地桌面排查工具（MIT License，公开内测版，非 OpenAI / Microsoft 官方工具）：把 Codex 安装位置、本地 app-server 服务、配置文件、本机代理端口、模型额度与官方平台容量分开判断，智能匹配端口并先预览修复方案，确认后才执行且支持一键" />
+  <meta property="og:url" content="https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/pages/ayai-codex-rescue-v020-guide.html" />
+  <style>
+:root { --bg:#faf8f4; --card:#ffffff; --ink:#1b1d1b; --sub:#5c5b55; --line:#e6e0d4; --brand:#2f6f4e; --brand-soft:#edf7f1; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei","PingFang SC",sans-serif; background:var(--bg); color:var(--ink); line-height:1.72; }
+header.site-nav { background:#fff; border-bottom:1px solid var(--line); position:sticky; top:0; z-index:10; }
+.nav-inner { max-width:940px; margin:0 auto; padding:14px 20px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; }
+.brand-link { font-weight:800; color:var(--ink); text-decoration:none; font-size:17px; }
+.nav-links { display:flex; flex-wrap:wrap; gap:16px; font-size:14px; }
+.nav-links a { color:var(--brand); text-decoration:none; font-weight:600; }
+.nav-links a:hover { text-decoration:underline; }
+main { max-width:940px; margin:28px auto 64px; padding:0 20px; }
+article { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:32px 36px; box-shadow:0 8px 28px -18px rgba(0,0,0,0.12); }
+@media (max-width:640px) { article { padding:22px 18px; } }
+h1 { font-size:28px; line-height:1.3; margin-top:0; }
+h2 { font-size:21px; margin-top:32px; padding-bottom:8px; border-bottom:1px solid var(--line); }
+h3 { font-size:17px; margin-top:24px; }
+a { color:var(--brand); }
+blockquote { margin:18px 0; padding:14px 18px; border-left:4px solid var(--brand); background:var(--brand-soft); border-radius:0 10px 10px 0; color:#2b3a32; }
+code { background:#f2efe8; padding:2px 6px; border-radius:5px; font-family:Consolas,Menlo,monospace; font-size:0.9em; }
+pre { background:#181b19; color:#eef2ef; padding:16px 18px; border-radius:10px; overflow-x:auto; }
+pre code { background:none; padding:0; color:inherit; }
+.table-wrap { overflow-x:auto; margin:18px 0; }
+table { width:100%; border-collapse:collapse; font-size:14.5px; }
+th, td { border:1px solid var(--line); padding:10px 12px; text-align:left; }
+th { background:#f5f2eb; font-weight:700; }
+hr { border:none; border-top:1px solid var(--line); margin:28px 0; }
+.doc-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px; margin:20px 0; }
+.doc-card { display:block; padding:16px 18px; background:#fff; border:1px solid var(--line); border-radius:12px; text-decoration:none; color:var(--ink); transition:border-color .15s; }
+.doc-card:hover { border-color:var(--brand); }
+.doc-card .tag { display:inline-block; font-size:12px; font-weight:700; color:var(--brand); background:var(--brand-soft); padding:2px 8px; border-radius:999px; margin-bottom:6px; }
+.doc-card .title { font-weight:700; font-size:15.5px; line-height:1.4; }
+.community-box { margin-top:28px; padding:20px 24px; background:#f5f9f6; border:1px solid #cce3d5; border-radius:14px; }
+.community-box h2 { margin-top:0; border:none; padding-bottom:0; font-size:18px; }
+footer { max-width:940px; margin:0 auto 40px; padding:0 20px; font-size:13px; color:var(--sub); text-align:center; }
+</style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"AYai Codex 急救箱 v0.2.0（免费开源）：网页能用但 Codex 桌面端一直重连、身份验证不可用一键排查","description":"独立开源 Windows x64 本地桌面排查工具（MIT License，公开内测版，非 OpenAI / Microsoft 官方工具）：把 Codex 安装位置、本地 app-server 服务、配置文件、本机代理端口、模型额度与官方平台容量分开判断，智能匹配端口并先预览修复方案，确认后才执行且支持一键","inLanguage":"zh-CN","url":"https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/pages/ayai-codex-rescue-v020-guide.html","dateModified":"2026-12-16","publisher":{"@type":"Organization","name":"AI 订阅与排障实操手册","url":"https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/"}}</script>
+</head>
+<body>
+  <header class="site-nav">
+    <div class="nav-inner">
+      <a class="brand-link" href="https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/">AI 订阅与排障实操手册 (2026)</a>
+      <nav class="nav-links">
+        <a href="https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/">首页目录</a>
+        <a href="https://github.com/yunrongy424-oss/chatgpt-plus-china-guide" target="_blank" rel="noopener">GitHub 源码</a>
+        <a href="https://aiytw.com/guide" target="_blank" rel="noopener">图文教程中心</a>
+        <a href="https://aiytw.com/" target="_blank" rel="noopener">阿杨ai源头</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <article>
+      <h1>AYai Codex 急救箱 v0.2.0（免费开源）：网页能用但 Codex 桌面端一直重连、身份验证不可用一键排查</h1>
+<blockquote>独立开源 Windows x64 本地桌面排查工具（MIT License，公开内测版，非 OpenAI / Microsoft 官方工具）：把 Codex 安装位置、本地 <code>app-server</code> 服务、配置文件、本机代理端口、模型额度与官方平台容量分开判断，智能匹配端口并先预览修复方案，确认后才执行且支持一键恢复原始设置。</blockquote>
+<h2>一、下载地址与 SHA-256 校验</h2>
+<ul>
+<li><strong>阿杨ai源头官网直链（国内免加速）</strong>：<a href="https://aiytw.com/downloads/AYai-Codex-Rescue-v0.2.0-win-x64.zip" target="_blank" rel="noopener">AYai-Codex-Rescue-v0.2.0-win-x64.zip（60.8 MB）</a></li>
+<li><strong>官网常见问题入口</strong>：<a href="https://aiytw.com/faq" target="_blank" rel="noopener">https://aiytw.com/faq</a></li>
+<li><strong>完整中文图文教程</strong>：<a href="https://aiytw.com/guide/ayai-codex-rescue-yijian-paicha-gongju" target="_blank" rel="noopener">AYai Codex 急救箱排查与下载说明（aiytw.com）</a></li>
+<li><strong>GitHub 开源仓库 &amp; Release</strong>：<a href="https://github.com/yunrongy424-oss/ayai-codex-rescue" target="_blank" rel="noopener">github.com/yunrongy424-oss/ayai-codex-rescue</a> · <a href="https://github.com/yunrongy424-oss/ayai-codex-rescue/releases/tag/v0.2.0" target="_blank" rel="noopener">v0.2.0 Release</a></li>
+<li><strong>GitHub Pages 项目主页</strong>：<a href="https://yunrongy424-oss.github.io/ayai-codex-rescue/" target="_blank" rel="noopener">yunrongy424-oss.github.io/ayai-codex-rescue</a></li>
+</ul>
+<pre><code>Get-FileHash .\AYai-Codex-Rescue-v0.2.0-win-x64.zip -Algorithm SHA256
+# 预期 SHA-256:
+# 2F4155B26FEE659C47203CEA97662479D7A53FC4213AE79CD87614D5260BFBBA</code></pre>
+<h2>二、3 大核心排查模块与隐私边界</h2>
+<ol>
+<li><strong>端口匹配与双站预检</strong>：读取 Windows 手动代理、环境代理与常见客户端本机监听端口（至多 6 个候选），对 <code>chatgpt.com</code> 与 <code>auth.openai.com</code> 做双站 HTTPS 预检，双通过才可选，确认后写入并支持撤销。</li>
+<li><strong>文件与配置精准隔离</strong>：核查微软商店包、主程序、<code>app-server</code> 服务与 <code>~/.codex/config.toml</code> 顶层配置错误，不重置聊天、不删除 <code>auth.json</code> 与 MCP 配置。</li>
+<li><strong>按报错分流 &amp; 加密还原</strong>：明确区分「一直在重新连接」「账户身份验证不可用」「Selected model is at capacity（临时满载）」，首次写入前使用 DPAPI 本地加密保存还原点，支持界面「恢复原始设置」或 <code>Rollback.cmd</code> 撤销。</li>
+</ol>
+<h2>三、延伸订阅与排障链接</h2>
+<ul>
+<li><a href="https://aiytw.com/" target="_blank" rel="noopener">阿杨ai源头官网：ChatGPT Plus / Pro 菲区、埃区、智利区自助代充实时价格</a></li>
+<li><a href="https://aiytw.com/guide/gpt-daichong-2026-zizhu-kami-bikeng-zhinan" target="_blank" rel="noopener">GPT代充与 ChatGPT代充 2026 购买决策与防坑总指南</a></li>
+<li><a href="https://aiytw.com/guide/gpt-6-3-astra-tibo-dongtai-yuce-yu-dingyue-zhunbei" target="_blank" rel="noopener">GPT-6.3 Astra 正式发布深度拆解：3 倍 Work/Codex 用量与 Persistent Mode</a></li>
+<li><a href="https://yunrongy424-oss.github.io/codex-clean/" target="_blank" rel="noopener">配套开源工具 codex-clean：清理第三方中转站注入、还原官方 Codex</a></li>
+</ul>
+      
+      <section class="community-box">
+        <h2>延伸阅读与原站指南</h2>
+        <ul>
+          <li><a href="https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/">← 返回中英双语文档总目录</a></li>
+          <li><a href="https://aiytw.com/guide" target="_blank" rel="noopener">阿杨ai源头 · 完整 AI 订阅与报错排查图文库</a></li>
+          <li><a href="https://aiytw.com/" target="_blank" rel="noopener">阿杨ai源头主页（ChatGPT / Gemini / Grok / Codex 接码）</a></li>
+        </ul>
+      </section>
+    </article>
+  </main>
+  <footer>
+    <p>开源中英双语 AI 订阅与排障知识库（独立第三方技术整理，非 OpenAI / Google / xAI / Apple 官方） · <a href="https://aiytw.com/guide" target="_blank" rel="noopener">更多完整教程</a></p>
+  </footer>
+</body>
+</html>

@@ -100,6 +100,7 @@
 本仓库内置中英文原创实测排查文档，方便国内用户及 AI 搜索引擎查阅：
 
 ### 中文实操文档
+- 🩺 [AYai Codex 急救箱 v0.2.0（免费开源）：网页能用但 Codex 桌面端一直重连、身份验证不可用一键排查](./docs/ayai-codex-rescue-v020-guide.md)
 - 💰 [2026 学生党与新手实测：ChatGPT Plus 美区半价 $10/月 触发规律与日区 0 元试用封号避坑](./docs/chatgpt-plus-us-half-price-10-guide.md)
 - 🛠️ [OpenAI Codex 报错用不了怎么修？403 Forbidden、1455 端口冲突、WSL 回调与 429 限额排查手册](./docs/codex-cli-403-1455-wsl-troubleshooting.md)
 - 🚀 [Google Antigravity（反重力）报错用不了怎么办？卡加载、429 额度与地区排查手册](./docs/google-antigravity-errors-429-stuck-loading-fix.md)
@@ -199,5 +200,10 @@
 - [Fixing ChatGPT Plus "Payment was not approved" & Desktop Phone Verification in the GPT-6.3 Astra Era (Google Blogger #3)](https://ai-dev-notes-2026.blogspot.com/2026/12/fixing-chatgpt-plus-payment-was-not.html)
 - [Fixing ChatGPT "Payment was not approved" & Desktop Phone Verification After Top-Up (GitBook #4)](https://ayai-dev.gitbook.io/ai-cli-and-chatgpt-billing-troubleshooting-2026/chatgpt-payment-not-approved-and-phone-verification-skip-2026)
 - [Fixing ChatGPT Plus "Payment was not approved" & Desktop Phone Verification After Top-Up (Velog #3 · `@ayaidev`)](https://velog.io/@ayaidev/Fixing-ChatGPT-Plus-Payment-was-not-approved-Desktop-Phone-Verification-After-Top-Up-GPT-6.3-Astra)
+- [AYai Codex 急救箱 v0.2.0（MIT 开源项目主页 · GitHub Pages）](https://yunrongy424-oss.github.io/ayai-codex-rescue/)（源码与 Release：[github.com/yunrongy424-oss/ayai-codex-rescue](https://github.com/yunrongy424-oss/ayai-codex-rescue) · 官网本站直链下载与图文说明：[aiytw.com/guide/ayai-codex-rescue-yijian-paicha-gongju](https://aiytw.com/guide/ayai-codex-rescue-yijian-paicha-gongju) · [常见问题入口](https://aiytw.com/faq)）
+- [Open-Source Release: AYai Codex Rescue v0.2.0 (Google Blogger #4 · 纯 DOFOLLOW)](https://ai-dev-notes-2026.blogspot.com/2026/12/open-source-release-ayai-codex-rescue.html)
+- [AYai Codex Rescue v0.2.0 Windows Diagnostic Tool Guide (GitBook #5 · 纯 DOFOLLOW)](https://ayai-dev.gitbook.io/ai-cli-and-chatgpt-billing-troubleshooting-2026/ayai-codex-rescue-v0-2-0-open-source-windows-diagnostic-tool)
+- [AYai Codex 急救箱 v0.2.0 开源发布与排障清单（Telegraph · 2026-12-16）](https://telegra.ph/AYai-Codex-Rescue-v020-Open-Source-Troubleshooting-Guide-12-16) · [Write.as 英文笔记](https://write.as/x1rqxvxxl29s6.md) · [GitHub Gist 速查](https://gist.github.com/yunrongy424-oss/33bbc370066349711f3094b4dc090b03)
+- [AYai Codex Rescue v0.2.0 免费 Windows 工具页（itch.io Tools）](https://ayaidev.itch.io/ayai-codex-rescue)
 
 > 如果本指南帮你避开了支付或报错坑，欢迎点一个 Star 收藏备用；遇到新的报错场景也欢迎提 Issue 补充。
